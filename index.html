@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>いろはホーム ウェブサイト（確認用ドラフト）</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="横須賀市武の工務店、株式会社いろはホーム。増改築、リノベーション、水回り、マンション・戸建リフォーム、新築、外構工事まで。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="株式会社いろはホーム">
+<meta property="og:title" content="株式会社いろはホーム｜横須賀のリフォーム・リノベーション">
+<meta property="og:description" content="横須賀市武の工務店。増改築、リノベーション、水回り、マンション・戸建リフォーム、新築、外構工事まで。">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" id="ld-org">{}</script>
+<script type="application/ld+json" id="ld-faq">{}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{--p:#FFFFFF;--k:#0A0A0A;--m:#7A6F67;--l:#E2DEDA;--ph:#EFECE9;--dk:#3B3835;--pad:60px;
+  --jp:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;--en:"Figtree",var(--jp);
+  --ui:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;--acc:#23466F;--edw:440px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--p);color:var(--k);font-family:var(--jp);font-size:14px;line-height:1.95;letter-spacing:.07em;font-feature-settings:"palt" 1;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.en{font-family:var(--en);letter-spacing:.02em}
+.sm{font-family:var(--en);font-size:11px;font-weight:600;letter-spacing:.12em;line-height:1.3;color:var(--m);text-transform:uppercase}
+.wrap{padding-inline:var(--pad)}
+.top{padding-top:160px}
+#site{transition:margin-right .25s}
+body.ed-open #site{margin-right:var(--edw)}
+
+/* password gate */
+body.locked{overflow:hidden}
+body.locked .mb,body.locked .nav{display:none}
+#gate{position:fixed;inset:0;z-index:100;background:var(--p);display:flex;align-items:center;justify-content:center;padding:24px 24px calc(24px + 7vh)}
+#gf{width:min(340px,100%);display:flex;flex-direction:column;gap:26px;align-items:stretch}
+.glogo{height:34px;width:auto;align-self:center}
+.gt{margin:-6px 0 8px;text-align:center;font-size:12px;letter-spacing:.24em;color:var(--m)}
+.gl2{display:flex;flex-direction:column;gap:8px;font-size:12px;color:var(--m);letter-spacing:.1em}
+.gl2 input{border:0;border-bottom:1px solid var(--k);background:transparent;padding:10px 0;font:inherit;font-size:16px;letter-spacing:.08em;color:var(--k);border-radius:0;outline:none}
+.gl2 input:focus{border-bottom-width:2px;padding-bottom:9px}
+#gf button{background:var(--k);color:var(--p);border:0;padding:15px 0;border-radius:999px;cursor:pointer;font-size:13px;letter-spacing:.3em;font-family:var(--jp)}
+.gm{margin:-12px 0 0;min-height:1.4em;text-align:center;font-size:12px;color:#A23B2A}
+/* header */
+.hd{position:relative;z-index:4;padding:36px var(--pad) 0;display:flex;align-items:flex-start;justify-content:space-between}
+.hd.over{position:absolute;left:0;right:0;top:0;color:#fff}
+.logo{display:block;line-height:1;cursor:pointer}
+.logo b{display:block;font-family:var(--en);font-weight:600;font-size:19px;letter-spacing:.16em}
+.logo span{display:block;font-size:10.5px;letter-spacing:.28em;margin-top:9px;opacity:.75}
+.logo img{height:28px;width:auto;max-width:220px}
+.ft .logo img{height:24px}
+.hd.over .logo img{filter:brightness(0) invert(1)}
+.mb{position:fixed;top:30px;right:calc(var(--pad) - 8px);z-index:20;width:44px;height:40px;border:0;background:transparent;cursor:pointer;color:#fff;mix-blend-mode:difference;display:flex;align-items:center;justify-content:center}
+body.ed-open .mb{right:calc(var(--edw) + var(--pad) - 8px)}
+.mb i,.mb i::before,.mb i::after{display:block;width:26px;height:1px;background:currentColor;position:relative;transition:transform .25s,background .2s}
+.mb i::before,.mb i::after{content:"";position:absolute;left:0}
+.mb i::before{top:-7px}.mb i::after{top:7px}
+body.nav-open .mb{mix-blend-mode:normal;color:var(--k)}
+body.nav-open .mb i{background:transparent}
+body.nav-open .mb i::before{transform:translateY(7px) rotate(45deg)}
+body.nav-open .mb i::after{transform:translateY(-7px) rotate(-45deg)}
+.nav{position:fixed;top:0;right:0;bottom:0;z-index:15;width:min(440px,100%);background:color-mix(in srgb,var(--p) 82%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding:110px var(--pad) 40px;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.7,.2,1);visibility:hidden}
+body.nav-open .nav{transform:none;visibility:visible}
+body.ed-open .nav{right:var(--edw)}
+.nav a{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--l);cursor:pointer}
+.nav a b{font-family:var(--en);font-weight:500;font-size:19px;letter-spacing:.04em}
+.nav a span{font-size:11.5px;color:var(--m)}
+.nav .sub{padding:4px 0 10px 14px;border-bottom:1px solid var(--l)}
+.nav .sub a{border:0;padding:5px 0;font-size:12.5px;color:var(--m)}
+.nav .sub a:hover,.nav a:hover b{color:var(--k)}
+.nav .tel{margin-top:auto;font-family:var(--en);font-size:22px;letter-spacing:.06em}
+.nav .tel small{display:block;font-size:11px;color:var(--m);letter-spacing:.1em}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--dk)}
+.hero .im{width:100%;height:100vh;min-height:520px;max-height:1000px;object-fit:cover}
+.hero .ph{height:100vh;min-height:520px;max-height:1000px;background:var(--dk);color:#8E847C}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.3),transparent 24%,transparent 62%,rgba(0,0,0,.42));pointer-events:none}
+.hcap{position:absolute;left:var(--pad);right:var(--pad);bottom:48px;z-index:1}
+.hcopy{margin:0;font-family:var(--en);font-weight:300;font-size:clamp(34px,5.4vw,76px);line-height:1.05;letter-spacing:.01em}
+.hsub{margin:18px 0 0;font-size:13px;letter-spacing:.16em;opacity:.9}
+.scroll{position:absolute;right:var(--pad);bottom:48px;z-index:1;writing-mode:vertical-rl;font-family:var(--en);font-size:10.5px;letter-spacing:.3em}
+.ph{display:flex;align-items:center;justify-content:center;background:var(--ph);color:var(--m);font-family:var(--en);font-size:11px;letter-spacing:.14em;width:100%;aspect-ratio:3/2}
+
+/* sections */
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);padding-top:120px}
+.intro h1,.intro h2{margin:0;font-weight:500;font-size:clamp(21px,2vw,28px);line-height:1.7;letter-spacing:.1em}
+.lead p{margin:0 0 1.3em;max-width:34em}
+.sec{padding-top:180px}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--k);margin-bottom:48px}
+.sh h2{margin:0;font-family:var(--en);font-weight:300;font-size:clamp(26px,2.6vw,36px);line-height:1;letter-spacing:.01em}
+.sh h2 small{font-family:var(--jp);font-size:12px;color:var(--m);margin-left:16px;letter-spacing:.14em;font-weight:400}
+.more{font-family:var(--en);font-size:12px;letter-spacing:.12em;color:var(--m);cursor:pointer;white-space:nowrap}
+.more:hover{color:var(--k)}
+.pt{font-size:clamp(28px,3vw,44px);font-family:var(--en);font-weight:300;margin:0;line-height:1.1;letter-spacing:.01em}
+.pt small{display:block;font-family:var(--jp);font-size:12.5px;color:var(--m);letter-spacing:.2em;margin-top:16px;font-weight:400}
+
+/* works grid */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;row-gap:72px}
+.card{display:block;cursor:pointer}
+.card .cim{aspect-ratio:1.5/1;overflow:hidden;background:var(--ph)}
+.card .cim img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.card:hover .cim img{transform:scale(1.03)}
+.card .ph{aspect-ratio:auto;height:100%}
+.card .cm{display:flex;justify-content:space-between;gap:12px;margin-top:16px}
+.card .ct{margin-top:6px;font-size:14px;font-weight:500;line-height:1.6}
+.empty{color:var(--m);padding:40px 0;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 56px}
+.chips a{font-size:12.5px;color:var(--m);cursor:pointer;padding-bottom:4px;border-bottom:1px solid transparent}
+.chips a.on{color:var(--k);border-bottom-color:var(--k)}
+.chips a:hover{color:var(--k)}
+.chips a i{font-style:normal;font-family:var(--en);font-size:10.5px;margin-left:5px}
+
+/* service index */
+.svc{list-style:none;margin:-48px 0 0;padding:0}
+.svc a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1fr) 60px 24px;gap:16px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--l);cursor:pointer;transition:padding .3s}
+.svc a:hover{padding-left:12px}
+.svc .n{font-family:var(--en);font-size:12px;color:var(--m)}
+.svc .j{font-size:17px;font-weight:500;letter-spacing:.1em}
+.svc .e{font-family:var(--en);font-size:13px;color:var(--m);letter-spacing:.04em}
+.svc .c{font-family:var(--en);font-size:12px;color:var(--m);text-align:right}
+.svc .ar{font-family:var(--en);text-align:right}
+
+/* two columns / tables */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);padding-top:120px}
+.two>.sm{padding-top:6px}
+.dl{margin:0;border-top:1px solid var(--l)}
+.dl div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--l)}
+.dl dt{font-size:12px;color:var(--m);padding-top:2px}
+.dl dd{margin:0}
+.dl a{border-bottom:1px solid var(--l)}
+.txt p{margin:0 0 1.3em;max-width:34em}
+.sign{margin-top:28px;font-size:13px}
+.sign b{font-size:16px;font-weight:500;letter-spacing:.2em;margin-left:12px}
+.repw{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--pad);padding-top:120px;align-items:start}
+.repw .ph,.repw .pimg{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--ph)}
+.repw .role{margin-bottom:14px}
+.repw .nm{margin:0;font-weight:500;font-size:clamp(24px,2.4vw,32px);letter-spacing:.3em;line-height:1.3}
+.repw .ne{font-family:var(--en);font-size:12px;color:var(--m);letter-spacing:.16em;margin-top:10px}
+.repw .txt{margin-top:36px}
+.repw .tl{margin-top:36px}
+.msg h2{margin:0 0 32px;font-weight:500;font-size:clamp(20px,2vw,28px);line-height:1.7;letter-spacing:.1em}
+@media (max-width:700px){.repw{grid-template-columns:1fr;gap:32px;padding-top:72px}.repw .ph,.repw .pimg{width:72%}}
+.mimg{margin-bottom:40px;max-width:420px}
+.mimg img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--l)}
+.tl li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--l)}
+.tl li span:first-child{font-family:var(--en);font-size:12.5px;color:var(--m)}
+.offices{display:grid;gap:56px}
+.of h3{margin:0 0 4px;font-size:15px;font-weight:500;letter-spacing:.14em}
+.of p{margin:0 0 16px}
+.map{aspect-ratio:16/9;background:linear-gradient(90deg,var(--l) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(var(--l) 1px,transparent 1px) 0 0/40px 40px,var(--ph);display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;color:var(--m);font-size:12px;text-align:center;padding:16px}
+.go{display:inline-block;margin-top:14px;font-family:var(--en);font-size:12px;letter-spacing:.1em;color:var(--m);border-bottom:1px solid currentColor;padding-bottom:2px}
+.go:hover{color:var(--k)}
+
+/* cta */
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);padding:72px 0;border-top:1px solid var(--k);border-bottom:1px solid var(--l)}
+.cta .big{font-family:var(--en);font-weight:300;font-size:clamp(30px,3.6vw,52px);letter-spacing:.04em;line-height:1.1;display:block}
+.cta .note{color:var(--m);font-size:12.5px;margin-top:12px}
+.btn-o{display:inline-flex;align-items:center;gap:18px;border:1px solid var(--k);border-radius:999px;padding:14px 32px;font-size:13px;cursor:pointer;transition:background .2s,color .2s;align-self:flex-start}
+.btn-o:hover{background:var(--k);color:var(--p)}
+
+/* detail */
+.dhero{position:relative;color:#fff;background:var(--dk)}
+.dhero .im,.dhero .ph{width:100%;height:86vh;min-height:460px;max-height:960px;object-fit:cover}
+.dhero .ph{background:var(--dk);color:#8E847C;aspect-ratio:auto}
+.dhero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.28),transparent 24%,transparent 64%,rgba(0,0,0,.4));pointer-events:none}
+.dhero .hcap h1{margin:0;font-weight:500;font-size:clamp(20px,2.2vw,30px);letter-spacing:.14em;line-height:1.5}
+.dhero .hcap .sm{color:#fff;opacity:.85;margin-bottom:12px}
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:24px;padding-top:120px;align-items:start}
+.gal figure{margin:0}
+.gal img{width:100%;height:auto}
+.gal .g0{grid-column:1/-1}
+.gal .g1{grid-column:1/span 7}
+.gal .g2{grid-column:8/span 5;margin-top:160px}
+.gal .g3{grid-column:3/span 8}
+.pn{display:flex;justify-content:space-between;gap:20px;margin-top:140px;border-top:1px solid var(--k);padding-top:16px;font-size:13px}
+.pn a{cursor:pointer}.pn a:hover{color:var(--m)}
+
+/* flow / faq / before-after / recruit */
+.flow{list-style:none;margin:-49px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;counter-reset:f}
+.flow li{border-top:1px solid var(--k);padding-top:18px;counter-increment:f}
+.flow li::before{content:counter(f,decimal-leading-zero);display:block;font-family:var(--en);font-size:12px;color:var(--m);margin-bottom:22px;letter-spacing:.08em}
+.flow b{display:block;font-weight:500;font-size:15px;letter-spacing:.12em;margin-bottom:10px}
+.flow p{margin:0;font-size:13px;color:var(--m);line-height:1.9}
+.faq{border-top:1px solid var(--l)}
+.faq details{border-bottom:1px solid var(--l)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:32px minmax(0,1fr) 20px;gap:12px;padding:22px 0;font-weight:500;letter-spacing:.08em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";font-family:var(--en);font-weight:300;font-size:18px;line-height:1.4}
+.faq summary::after{content:"+";font-family:var(--en);font-weight:300;font-size:18px;text-align:right;line-height:1.4;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;padding:0 32px 24px 0;color:var(--m)}
+.faq .a::before{content:"A";font-family:var(--en);font-weight:300;font-size:18px;color:var(--k);line-height:1.4}
+.faq .a p{margin:0 0 .8em}
+.ba{display:grid;gap:56px;padding-top:120px}
+.cmp{margin:0;position:relative}
+.gal figure.wide{grid-column:1/-1;margin-top:0}
+.cmp .after{display:block;width:100%;height:auto}
+.cmp .st.crp .after,.cmp .before.crp{position:absolute;max-width:none;height:auto}
+.cmp .bt{position:absolute;inset:0;transform-origin:50% 50%}
+.cmp .before{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.cmp .ph{display:block;width:100%;aspect-ratio:3/2}
+.cmp .st{position:relative;overflow:hidden}
+.cmp .before{transform-origin:50% 50%}
+.cmp .bw{position:absolute;inset:0;overflow:hidden;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cmp .bw .ph{background:#D9D4CF}
+.cmp .knob{position:absolute;top:0;left:var(--p);width:2px;aspect-ratio:auto;height:100%;background:#fff;transform:translateX(-1px);pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.cmp .knob::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;color:var(--k);display:flex;align-items:center;justify-content:center;font-family:var(--en);font-size:16px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;-webkit-appearance:none;appearance:none;background:transparent;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.cmp .lb{position:absolute;top:14px;font-family:var(--en);font-size:11px;letter-spacing:.14em;color:#fff;background:rgba(0,0,0,.45);padding:5px 10px;border-radius:999px;pointer-events:none}
+.cmp .lb.l{left:14px}.cmp .lb.r{right:14px}
+.cmp figcaption{margin-top:12px;font-size:12.5px;color:var(--m)}
+.ba .row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ba figure{margin:0}
+.ba img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--ph)}
+.ba .ph{aspect-ratio:4/3}
+.ba figcaption{margin-top:10px}
+.ba .cap{grid-column:1/-1;font-size:12.5px;color:var(--m);margin-top:-36px}
+.job h3{margin:0 0 6px;font-weight:500;font-size:clamp(19px,1.8vw,24px);letter-spacing:.14em;line-height:1.5}
+.job .je{font-family:var(--en);font-size:12px;color:var(--m);letter-spacing:.06em;margin-bottom:24px}
+.job .lead{margin-bottom:32px}
+.rnote{margin-top:48px;font-size:12px;color:var(--m)}
+.areaLine{margin-top:20px;font-size:12.5px;color:var(--m)}
+@media (max-width:1100px){.flow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}}
+@media (max-width:700px){.flow{grid-template-columns:1fr;gap:28px}.flow li::before{margin-bottom:10px}.ba .row{grid-template-columns:1fr 1fr;gap:10px}}
+/* policy */
+.pol{max-width:42em}
+.pol>p:first-child{margin-top:0}
+.pol h3{margin:48px 0 10px;padding-top:16px;border-top:1px solid var(--l);font-size:15px;font-weight:500;letter-spacing:.12em}
+.pol p{margin:0 0 1em}
+.pol ul{margin:0 0 1em;padding-left:1.2em}
+.pol li{margin:.2em 0}
+.pdate{margin-top:56px;color:var(--m);font-size:12.5px}
+.agree{flex-direction:row!important;align-items:center;gap:10px!important;color:var(--k)!important;font-size:13px!important;cursor:pointer}
+.agree input{width:16px;height:16px;margin:0;accent-color:var(--k);flex:none}
+.agree a{border-bottom:1px solid currentColor}
+/* contact form */
+.form{display:flex;flex-direction:column;gap:26px;max-width:560px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:12px;color:var(--m)}
+.form label em{font-style:normal;color:var(--k);margin-left:4px}
+.form input,.form textarea,.form select{border:0;border-bottom:1px solid var(--k);background:transparent;padding:8px 0;font:inherit;font-size:14px;color:var(--k);border-radius:0}
+.form textarea{min-height:150px;resize:vertical}
+.form input:focus,.form textarea:focus,.form select:focus{outline:none;border-bottom-width:2px}
+.form button{align-self:flex-start;background:var(--k);color:var(--p);border:0;padding:14px 44px;border-radius:999px;cursor:pointer;font-family:var(--en);letter-spacing:.14em;font-size:12.5px}
+.form button:disabled{opacity:.25;cursor:not-allowed}
+.fmsg{font-size:12.5px;color:var(--m);min-height:1.4em}
+
+/* footer */
+.ft{margin-top:200px;padding:64px var(--pad) 40px;border-top:1px solid var(--l);display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:var(--pad);font-size:12.5px}
+.ft .logo{color:var(--k);margin-bottom:28px}
+.ft .addr p{margin:0 0 14px;color:var(--m)}
+.ft .addr b{display:block;color:var(--k);font-weight:500;font-size:12px}
+.ft nav{display:flex;flex-direction:column;gap:7px}
+.ft nav a{cursor:pointer;font-family:var(--en);letter-spacing:.06em}
+.ft nav a span{font-family:var(--jp);color:var(--m);font-size:11px;margin-left:10px}
+.ft nav a:hover{color:var(--m)}
+.ft .cp{grid-column:1/-1;font-family:var(--en);font-size:10.5px;color:var(--m);letter-spacing:.08em;padding-top:40px}
+
+@media (max-width:1100px){:root{--pad:36px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}}
+@media (max-width:900px){body.ed-open #site{margin-right:0}body.ed-open .mb{right:calc(var(--pad) - 8px)}body.ed-open .nav{right:0}}
+@media (max-width:700px){
+  :root{--pad:20px}
+  body{font-size:13.5px}
+  .hd{padding-top:22px}.mb{top:16px}
+  .top{padding-top:120px}
+  .intro,.two,.cta{grid-template-columns:1fr;gap:24px}
+  .intro{padding-top:72px}.two{padding-top:80px}.sec{padding-top:110px}
+  .grid{grid-template-columns:1fr;row-gap:48px}
+  .svc a{grid-template-columns:40px minmax(0,1fr) 24px;gap:10px;padding:20px 0}
+  .svc .e,.svc .c{display:none}
+  .dl div{grid-template-columns:96px minmax(0,1fr)}
+  .tl li{grid-template-columns:84px 1fr}
+  .gal{grid-template-columns:1fr;padding-top:64px;row-gap:16px}
+  .gal figure{grid-column:1/-1!important;margin-top:0!important}
+  .gal .g2{width:78%;justify-self:end}
+  .hcap{bottom:32px}.scroll{display:none}
+  .ft{grid-template-columns:1fr;gap:36px;margin-top:120px}
+  .sh h2 small{display:block;margin:10px 0 0}
+}
+
+/* ===== CMS editor (only for editors) ===== */
+.edbtn{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:40;border:0;background:var(--k);color:#fff;border-radius:999px;padding:12px 22px;font-family:var(--ui);font-size:13px;letter-spacing:.04em;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.2)}
+body.ed-open .edbtn{display:none}
+.ed{position:fixed;top:0;right:0;bottom:0;width:var(--edw);z-index:50;background:#fff;border-left:1px solid #D3D9E0;display:flex;flex-direction:column;font-family:var(--ui);font-size:13px;letter-spacing:0;line-height:1.55;color:#15181C;transform:translateX(100%);transition:transform .25s;font-feature-settings:normal}
+body.ed-open .ed{transform:none}
+@media (max-width:900px){.ed{width:100%}}
+.ed-top{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #D3D9E0}
+.ed-top b{font-size:14px}
+.ed-st{font-size:11.5px;color:#5B646E;display:flex;align-items:center;gap:6px;margin-left:auto}
+.ed-st i{width:7px;height:7px;border-radius:50%;background:#2F6B47}
+.ed-st.saving i{background:var(--acc)}.ed-st.err i{background:#A23B2A}
+.ed-x{border:0;background:transparent;font-size:22px;cursor:pointer;color:#5B646E;width:32px;height:32px;line-height:1}
+.ed-tabs{display:flex;border-bottom:1px solid #D3D9E0;overflow-x:auto}
+.ed-tabs button{flex:1;border:0;background:transparent;padding:11px 8px;cursor:pointer;font-size:12.5px;color:#5B646E;border-bottom:2px solid transparent;white-space:nowrap}
+.ed-tabs button.on{color:#15181C;border-bottom-color:#15181C;font-weight:600}
+.ed-body{flex:1;overflow-y:auto;padding:18px 16px 60px;display:flex;flex-direction:column;gap:20px}
+.ed h4{margin:6px 0 -6px;font-size:11px;letter-spacing:.12em;color:#5B646E;font-weight:600}
+.f{display:flex;flex-direction:column;gap:4px}
+.f>span{font-size:12px;color:#5B646E}
+.f input,.f textarea,.f select,.rr input{border:1px solid #D3D9E0;background:#F4F6F8;border-radius:5px;padding:8px 10px;font:inherit;width:100%;min-width:0;color:#15181C}
+.f textarea{min-height:110px;resize:vertical;line-height:1.7}
+.f input:focus,.f textarea:focus,.rr input:focus{outline:none;border-color:var(--acc);background:#fff}
+.hint{font-size:11.5px;color:#5B646E}
+.up{border:1px dashed #C3CAD2;border-radius:6px;padding:12px;display:flex;gap:12px;align-items:center;background:#F4F6F8;position:relative;cursor:pointer}
+.up:hover{border-color:var(--acc)}
+.up input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.up .th{width:88px;aspect-ratio:3/2;border-radius:3px;background:#D3D9E0 center/cover no-repeat;flex:none}
+.up .tx{font-size:12px;color:#5B646E}.up .tx b{display:block;color:#15181C;font-weight:500}
+.gl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gl .g{position:relative;aspect-ratio:1;border-radius:4px;background:#D3D9E0 center/cover no-repeat;cursor:grab;touch-action:none;user-select:none;transition:box-shadow .15s}
+.gl .g.drag{z-index:5;cursor:grabbing;box-shadow:0 10px 28px rgba(0,0,0,.3);opacity:.92;transition:none}
+.gl .g.over{outline:2px solid var(--acc);outline-offset:2px}
+.gl .g.cov{outline:2px solid #15181C;outline-offset:2px}
+.gl .g .pre{position:absolute;top:4px;right:4px;border:0;border-radius:999px;background:rgba(0,0,0,.62);color:#fff;font-size:10.5px;padding:4px 7px;cursor:pointer;width:auto;height:auto;line-height:1}
+.gl .g .bdg{position:absolute;top:4px;right:4px;background:#fff;color:#15181C;font-size:10.5px;padding:3px 7px;border-radius:999px;line-height:1;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.gl .g.pick{cursor:pointer;box-shadow:inset 0 0 0 3px rgba(35,70,111,.0)}.gl .g.pick:hover{outline:2px solid var(--acc);outline-offset:2px}
+.gl .g.picked{outline:3px solid var(--acc);outline-offset:2px}
+.pickbar{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#EAF0F7;border:1px solid #C9D6E6;border-radius:6px;padding:8px 10px;font-size:12.5px;color:#23466F}
+.pcard{border:1px solid #D3D9E0;border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.pth{position:relative;aspect-ratio:3/2;border-radius:4px;background:#D3D9E0 center/cover no-repeat}
+.pth span{position:absolute;left:4px;bottom:4px;background:rgba(0,0,0,.62);color:#fff;font-size:10.5px;padding:3px 6px;border-radius:3px;line-height:1}
+.al-ov{position:fixed;inset:0;z-index:80;background:rgba(10,14,20,.6);display:flex;align-items:center;justify-content:center;padding:16px;font-family:var(--ui);letter-spacing:0;color:#15181C}
+.al-box{background:#fff;border-radius:8px;width:min(900px,100%);max-height:100%;overflow:auto;display:flex;flex-direction:column;gap:12px;padding:14px}
+.al-hd{display:flex;flex-direction:column;gap:4px}
+.al-st{position:relative;aspect-ratio:3/2;max-height:58vh;margin:0 auto;width:100%;overflow:hidden;background:#222;touch-action:none;cursor:move;border-radius:4px}
+.al-st img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none}
+.al-st .bf{position:absolute;inset:0;transform-origin:50% 50%}
+.al-grid{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to right,transparent calc(33.33% - .5px),rgba(255,255,255,.5) calc(33.33% - .5px),rgba(255,255,255,.5) calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),rgba(255,255,255,.5) calc(66.66% - .5px),rgba(255,255,255,.5) calc(66.66% + .5px),transparent calc(66.66% + .5px)),linear-gradient(to bottom,transparent calc(33.33% - .5px),rgba(255,255,255,.5) calc(33.33% - .5px),rgba(255,255,255,.5) calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),rgba(255,255,255,.5) calc(66.66% - .5px),rgba(255,255,255,.5) calc(66.66% + .5px),transparent calc(66.66% + .5px))}
+.cr-stage{display:flex;justify-content:center;background:#222;border-radius:4px;padding:10px}
+.cr-wrap{position:relative;display:inline-block;line-height:0;touch-action:none;user-select:none;overflow:hidden}
+.cr-wrap img{display:block;max-width:100%;max-height:56vh;width:auto;height:auto;pointer-events:none}
+.cr-box{position:absolute;box-shadow:0 0 0 9999px rgba(0,0,0,.55);outline:1px solid #fff;cursor:move}
+.cr-h{position:absolute;width:16px;height:16px;background:#fff;border:1px solid #333;border-radius:2px}
+.cr-h.nw{left:-8px;top:-8px;cursor:nwse-resize}.cr-h.ne{right:-8px;top:-8px;cursor:nesw-resize}.cr-h.sw{left:-8px;bottom:-8px;cursor:nesw-resize}.cr-h.se{right:-8px;bottom:-8px;cursor:nwse-resize}
+.seg2{display:inline-flex;border:1px solid #D3D9E0;border-radius:5px;overflow:hidden;align-self:flex-start}
+.seg2 button{border:0;background:#fff;padding:7px 16px;cursor:pointer;font-size:12.5px}.seg2 button+button{border-left:1px solid #D3D9E0}.seg2 button.on{background:#15181C;color:#fff}
+.cr-pre{display:flex;flex-wrap:wrap;gap:6px}.cr-pre:empty{display:none}.cr-pre .b{padding:5px 10px;font-size:12px}
+.al-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px}
+.al-row{display:grid;grid-template-columns:72px minmax(0,1fr) 52px;gap:8px;align-items:center;font-size:12.5px}
+.al-row input{width:100%;accent-color:#23466F}
+.al-v{font-variant-numeric:tabular-nums;color:#5B646E;text-align:right;font-size:12px}
+.al-ft{display:flex;gap:8px;align-items:center}
+@media (max-width:700px){.al-ctl{grid-template-columns:1fr}}
+.gl .g .star{color:rgba(255,255,255,.55)}.gl .g .star.on{background:#fff;color:#E0A100}
+.gl .g .ops{position:absolute;left:4px;right:4px;bottom:4px;display:flex;justify-content:space-between}
+.gl .g button{width:24px;height:24px;border:0;border-radius:4px;background:rgba(0,0,0,.62);color:#fff;cursor:pointer;font-size:12px;line-height:1}
+.rr{display:grid;grid-template-columns:110px minmax(0,1fr) 28px;gap:6px;align-items:center}
+.rr.three{grid-template-columns:70px 90px minmax(0,1fr) 28px}
+.rr button{border:0;background:transparent;color:#5B646E;cursor:pointer;font-size:16px}
+.b{border:1px solid #D3D9E0;background:#fff;border-radius:5px;padding:7px 14px;cursor:pointer;font-size:12.5px;align-self:flex-start}
+.b:hover{border-color:#15181C}
+.b.pr{background:#15181C;color:#fff;border-color:#15181C}
+.b.dg{color:#A23B2A}.b.dg.armed{background:#A23B2A;color:#fff;border-color:#A23B2A}
+.wl{border:1px solid #D3D9E0;border-radius:6px;overflow:hidden}
+.wl .it{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 10px;border-bottom:1px solid #E4E8EC;cursor:pointer}
+.wl .it:last-child{border-bottom:0}
+.wl .it:hover{background:#F4F6F8}
+.wl .th{width:48px;aspect-ratio:3/2;border-radius:3px;background:#D3D9E0 center/cover no-repeat}
+.wl .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wl .t small{display:block;color:#5B646E;font-size:11px}
+.wl .mv{display:flex;gap:2px}
+.wl .mv button{border:0;background:transparent;color:#5B646E;cursor:pointer;width:22px;height:24px;border-radius:3px}
+.wl .mv button:hover{background:#E4E8EC}
+.tag{font-size:10.5px;border:1px solid #D3D9E0;border-radius:10px;padding:0 7px;color:#5B646E}
+.chk{display:flex;gap:8px;align-items:center;font-size:13px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#15181C;color:#fff;padding:9px 16px;border-radius:5px;font-family:var(--ui);font-size:13px;letter-spacing:0;z-index:60}
+</style>
+</head>
+<body class="locked">
+<div id="gate"><form id="gf" autocomplete="off">
+  <img src="images/9c0706412cd72a46ce894f537fd1f686.png" alt="株式会社いろはホーム" class="glogo">
+  <p class="gt">ウェブサイト　確認用ドラフト</p>
+  <label class="gl2">パスワード<input id="gp" type="password" inputmode="text" autocapitalize="off" autocomplete="off" spellcheck="false"></label>
+  <button type="submit">開く</button>
+  <p id="gm" class="gm" role="status"></p>
+</form></div>
+<button class="mb" id="mb" aria-label="メニュー"><i></i></button>
+<nav class="nav" id="nav" aria-label="メニュー"></nav>
+<div id="site"></div>
+<div class="toast" id="toast" hidden></div>
+<div style="position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:rgba(10,10,10,.82);color:#fff;font:500 11px/1 var(--ui);letter-spacing:.06em;padding:8px 12px;border-radius:999px;pointer-events:none">ドラフト（確認用）</div>
+
+<script>
+(() => {
+"use strict";
+const CATS = [
+  ["apartment","マンションリフォーム","Apartment Renovation"],
+  ["house","戸建リフォーム","House Renovation"],
+  ["office","事務所内装","Office Interior"],
+  ["shop","店舗・クリニック内装","Shop & Clinic Interior"],
+  ["roof","屋根・防水・その他","Roof & Waterproofing"],
+  ["newhouse","戸建住宅新築工事","New House"],
+  ["exterior","外構工事","Exterior"]
+];
+const catOf = k => CATS.find(c=>c[0]===k) || CATS[0];
+
+// Shown until the stored content loads (same text as the current site)
+const DEF = {
+  name:"株式会社 いろはホーム", nameEn:"IROHA HOME", logoId:"",
+  heroId:"", heroCopy:"Build for Your Smile", heroSub:"住まいのことなら、なんでも。",
+  leadTitle:"大小に関わらず、\n住まいに関することなら\nなんでもご用命ください。",
+  lead:"増改築、リノベーション、水回り。大小に関わらず住まいに関することならなんでもご用命下さい。迅速に対応させていただきます。\n\nご在宅しながらのリフォームも安心してお任せください。徹底した養生、清掃でお客様のストレスにならないよう心がけています。",
+  msgTitle:"お客様に、若いエネルギーを届けます。",msg:"いろはホームは、完全自社施工の小さな会社です。大工である私が、打ち合わせから施工、アフターサービスまでを一貫して担当し、信頼できる専門業者と力を合わせて仕上げます。だからこそ、価格と工期には自信があります。\n\n大手リノベーション会社の下請けとして多くの現場を経験してきたことから、ご提案の力にも自信を持っています。直前のご変更や、ご予算に合わせた工事にも、お客様に寄り添って柔軟に対応いたします。\n\nまだまだ若輩者ではありますが、真摯な施工と技術には自信があります。住まいのことなら、どうぞお気軽にご相談ください。",msgName:"齊藤 宏典",msgNameEn:"",msgRole:"代表",repProfile:"横須賀市で大工の修行を積み、平成27年に齊藤工務店として独立。令和2年度に2級建築士試験に合格し、令和3年4月に株式会社いろはホームを設立しました。\n\nいまも大工として現場に立ちながら、打ち合わせから施工、アフターサービスまでを自ら担当しています。",repCareer:[{"y": "", "t": "横須賀市で大工の修行を積む"}, {"y": "平成27年", "t": "個人事業として独立、齊藤工務店を立ち上げ"}, {"y": "令和2年度", "t": "2級建築士試験に合格"}, {"y": "令和3年4月", "t": "株式会社いろはホームを設立"}, {"y": "令和3年8月", "t": "神奈川県知事許可を取得"}], msgImageId:"",
+  overview:[{"k": "会社名", "v": "株式会社 いろはホーム"}, {"k": "代表者", "v": "齊藤 宏典"}, {"k": "設立", "v": "令和3年（2021年）4月1日"}, {"k": "本店", "v": "〒238-0313 神奈川県横須賀市武 1-17-30"}, {"k": "作業場", "v": "〒238-0313 神奈川県横須賀市武 3-11-1"}, {"k": "TEL / FAX", "v": "046-815-7149"}, {"k": "携帯", "v": "090-6183-2276"}, {"k": "事業内容", "v": "リノベーション工事、増改築工事、新築注文住宅工事、屋根・雨樋工事、店舗改修工事、内装工事、水回り・設備・電設工事、塗装工事、古民家改修工事、その他住宅に関すること"}, {"k": "建設業許可", "v": "神奈川県知事 許可（般-3）第88896号"}, {"k": "保有資格", "v": "2級建築士"}, {"k": "加入保険", "v": ""}, {"k": "対応エリア", "v": ""}],
+  history:[{"y": "令和3年4月", "t": "株式会社いろはホームを設立"}, {"y": "令和3年8月", "t": "建設業許可（神奈川県知事 許可（般-3）第88896号）を取得"}],
+  offices:[{label:"本店",zip:"238-0313",addr:"神奈川県横須賀市武 1-17-30"},{label:"作業場",zip:"238-0313",addr:"神奈川県横須賀市武 3-11-1"}],
+  tel:"090-6183-2276", telNote:"お電話でお気軽にご相談ください", email:"", formUrl:"",
+  contactLead:"リフォームのご相談、お見積りのご依頼はお電話またはフォームから。現地の確認から、迅速に対応させていただきます。",
+  copyright:"",
+  flow:[{t:"ご相談",d:"お電話またはお問い合わせフォームから、お気軽にご相談ください。"},{t:"現地調査",d:"現地にお伺いし、住まいの状態とご要望を確認します。"},{t:"お見積り・ご提案",d:"調査の内容をもとに、工事内容とお見積りをご提案します。"},{t:"ご契約・着工",d:"内容にご納得いただいてから着工します。ご在宅中の工事も、徹底した養生と清掃で進めます。"},{t:"完成・お引き渡し",d:"仕上がりを一緒に確認して、お引き渡しします。"}],
+  faq:[{q:"住みながらリフォームできますか？",a:"はい。ご在宅しながらのリフォームも承っています。徹底した養生と清掃で、お客様のストレスにならないよう心がけています。"},{q:"小さな工事でも相談できますか？",a:"はい。増改築、リノベーション、水回りなど、大小に関わらず住まいに関することならなんでもご相談ください。"},{q:"どんな工事に対応していますか？",a:"マンション・戸建の全面リノベーション、増改築、戸建住宅の新築、事務所の内装工事を中心に、店舗の工事、屋根・防水、外構工事にも対応しています。"},{q:"お見積りは無料ですか？",a:""},{q:"対応エリアはどこですか？",a:""}],
+  recruitTitle:"地域の住まいを、\n一緒につくる仲間を募集しています。",recruitLead:"いろはホームは、神奈川県横須賀市を拠点に、住まいの増改築・リノベーション・水回りから、戸建住宅の新築、外構工事までを手がける工務店です。\n\nお客様が住みながら工事を進めることも多いからこそ、ていねいな養生と清掃、気持ちのよい現場づくりを大切にしています。経験を活かしたい方も、これから技術を身につけたい方も、まずはお気軽にご相談ください。",recruitNote:"※ドラフトの例文です。待遇などの内容は確定後に差し替えます。",jobs:[{"title": "現場管理者", "en": "Construction Manager", "open": true, "lead": "リフォームや新築工事の現場を、着工からお引き渡しまでまとめる仕事です。職人さんやお客様と話しながら、工程・品質・安全を管理します。", "rows": [{"k": "仕事内容", "v": "リフォーム・新築工事の現場管理（工程・品質・安全・予算）\n職人さん・協力業者との打ち合わせと手配\nお客様との打ち合わせ、現地調査、お見積り作成の補助"}, {"k": "応募資格", "v": "建築・リフォームの現場管理の経験がある方（目安3年以上）\n普通自動車免許（AT限定可）\n2級建築施工管理技士・2級建築士などの資格がある方は優遇"}, {"k": "雇用形態", "v": "正社員（試用期間3か月）"}, {"k": "給与", "v": "月給30万円〜45万円（経験・資格を考慮して決定）\n賞与あり（業績による）"}, {"k": "勤務時間", "v": "8:00〜17:00（休憩90分）"}, {"k": "休日・休暇", "v": "日曜・祝日、ほか会社カレンダーによる\n夏季休暇・年末年始休暇"}, {"k": "待遇・福利厚生", "v": "社会保険完備\n交通費支給\n資格取得支援\n社用車の貸与（現場への移動）"}]}, {"title": "大工", "en": "Carpenter", "open": true, "lead": "マンション・戸建のリフォームから新築まで、木工事を担っていただきます。経験のある方はもちろん、これから技術を身につけたい方も歓迎します。", "rows": [{"k": "仕事内容", "v": "リフォーム・新築工事の木工事（下地、造作、内装、建具の取り付けなど）\n現場の養生・清掃"}, {"k": "応募資格", "v": "大工の経験がある方（見習いからの方もご相談ください）\n普通自動車免許（AT限定可）"}, {"k": "雇用形態", "v": "正社員（試用期間3か月）\n一人親方として業務委託も相談可"}, {"k": "給与", "v": "月給25万円〜40万円（経験・技能を考慮して決定）\n業務委託の場合は日当でご相談"}, {"k": "勤務時間", "v": "8:00〜17:00（休憩90分）"}, {"k": "休日・休暇", "v": "日曜・祝日、ほか会社カレンダーによる\n夏季休暇・年末年始休暇"}, {"k": "待遇・福利厚生", "v": "社会保険完備（正社員）\n交通費支給\n道具手当\n資格取得支援"}]}],recruit:[{"k": "勤務地", "v": "各工事現場（神奈川県およびその近郊）"}, {"k": "選考の流れ", "v": "ご応募 → 面接（1〜2回）→ 内定"}, {"k": "応募方法", "v": "お問い合わせフォーム（ご相談の種類「採用への応募」）またはお電話でご連絡ください。"}],
+  policyDate:"",
+  policy:"株式会社いろはホーム（以下「当社」）は、お客様からお預かりする個人情報を、以下の方針に基づき適切に取り扱います。\n\n## 個人情報の利用目的\nお問い合わせの際にご提供いただいたお名前・メールアドレス・電話番号などの個人情報は、ご連絡およびお問い合わせへの回答のためにのみ利用いたします。\n\n## 第三者への開示・提供について\n当社は、次のいずれかに該当する場合を除き、ご本人の同意なく個人情報を第三者に開示・提供することはありません。\n・ご本人の同意がある場合\n・法令に基づき、公的機関から開示を求められた場合\n・人の生命、身体または財産の保護のために必要で、ご本人の同意を得ることが難しい場合\n\n## 個人情報の安全管理\n当社は、個人情報への不正アクセス、紛失、改ざん、漏えいなどを防ぐため、組織的・物理的・人的・技術的に適切な安全対策を講じ、関係法令を遵守して取り扱います。\n\n## 個人情報の訂正・削除\nご本人から個人情報の訂正・削除のご依頼があった場合は、ご本人であることを確認したうえで、速やかに対応いたします。\n\n## お問い合わせ窓口\n個人情報の取り扱いに関するお問い合わせ、開示・訂正・削除のご依頼は、お問い合わせフォームよりご連絡ください。"
+};
+let S = Object.assign(JSON.parse(JSON.stringify(DEF)), {"contactLead": "リノベーションのご相談、お見積りのご依頼は、お電話またはフォームから。工事の範囲やご予算の目安をお知らせいただくと、より具体的にご案内できます。", "copyright": "", "email": "", "faq": [{"a": "はい。ご在宅しながらのリフォームも承っています。徹底した養生と清掃で、お客様のストレスにならないよう心がけています。", "q": "住みながらリフォームできますか？"}, {"a": "マンション・戸建の全面リノベーション、増改築、戸建住宅の新築、事務所の内装工事を中心に、店舗・クリニックの内装、屋根・防水、外構工事にも対応しています。", "q": "どんな工事に対応していますか？"}, {"a": "当社では、間取りの変更を含む全面リノベーションや増改築など、住まい全体を整える工事を中心にお受けしています。部分的な工事は、時期や内容によってお受けできない場合もございますので、まずはご相談ください。", "q": "部分的な工事だけでも相談できますか？"}, {"a": "はい、お見積りは無料です。ただし、ほかの現場の状況などにより、ご対応が難しい場合もございます。まずはお気軽にご相談ください。", "q": "お見積りは無料ですか？"}, {"a": "神奈川県を中心に、その近郊まで対応しています。", "q": "対応エリアはどこですか？"}], "flow": [{"d": "お電話またはお問い合わせフォームから、お気軽にご相談ください。", "t": "ご相談"}, {"d": "現地にお伺いし、住まいの状態とご要望を確認します。", "t": "現地調査"}, {"d": "調査の内容をもとに、工事内容とお見積りをご提案します。", "t": "お見積り・ご提案"}, {"d": "内容にご納得いただいてから着工します。ご在宅中の工事も、徹底した養生と清掃で進めます。", "t": "ご契約・着工"}, {"d": "仕上がりを一緒に確認して、お引き渡しします。", "t": "完成・お引き渡し"}], "formUrl": "", "heroCopy": "Build for Your Smile", "heroId": "7ca05f2ce88a4e33961ee9c92e016cd5", "heroSub": "住まいを、まるごと整える。", "history": [{"t": "株式会社いろはホームを設立", "y": "令和3年4月"}, {"t": "建設業許可（神奈川県知事 許可（般-3）第88896号）を取得", "y": "令和3年8月"}], "jobs": [{"en": "Construction Manager", "lead": "リフォームや新築工事の現場を、着工からお引き渡しまでまとめる仕事です。職人さんやお客様と話しながら、工程・品質・安全を管理します。", "open": true, "rows": [{"k": "仕事内容", "v": "リフォーム・新築工事の現場管理（工程・品質・安全・予算）\n職人さん・協力業者との打ち合わせと手配\nお客様との打ち合わせ、現地調査、お見積り作成の補助"}, {"k": "応募資格", "v": "建築・リフォームの現場管理の経験がある方（目安3年以上）\n普通自動車免許（AT限定可）\n2級建築施工管理技士・2級建築士などの資格がある方は優遇"}, {"k": "雇用形態", "v": "正社員（試用期間3か月）"}, {"k": "給与", "v": "月給30万円〜45万円（経験・資格を考慮して決定）\n賞与あり（業績による）"}, {"k": "勤務時間", "v": "8:00〜17:00（休憩90分）"}, {"k": "休日・休暇", "v": "日曜・祝日、ほか会社カレンダーによる\n夏季休暇・年末年始休暇"}, {"k": "待遇・福利厚生", "v": "社会保険完備\n交通費支給\n資格取得支援\n社用車の貸与（現場への移動）"}], "title": "現場管理者"}, {"en": "Carpenter", "lead": "マンション・戸建のリフォームから新築まで、木工事を担っていただきます。経験のある方はもちろん、これから技術を身につけたい方も歓迎します。", "open": true, "rows": [{"k": "仕事内容", "v": "リフォーム・新築工事の木工事（下地、造作、内装、建具の取り付けなど）\n現場の養生・清掃"}, {"k": "応募資格", "v": "大工の経験がある方（見習いからの方もご相談ください）\n普通自動車免許（AT限定可）"}, {"k": "雇用形態", "v": "正社員（試用期間3か月）\n一人親方として業務委託も相談可"}, {"k": "給与", "v": "月給25万円〜40万円（経験・技能を考慮して決定）\n業務委託の場合は日当でご相談"}, {"k": "勤務時間", "v": "8:00〜17:00（休憩90分）"}, {"k": "休日・休暇", "v": "日曜・祝日、ほか会社カレンダーによる\n夏季休暇・年末年始休暇"}, {"k": "待遇・福利厚生", "v": "社会保険完備（正社員）\n交通費支給\n道具手当\n資格取得支援"}], "title": "大工"}], "lead": "マンション・戸建の全面リノベーションや増改築を中心に、間取りの変更から水回り、内装の仕上げまで、住まい全体を整える工事を手がけています。打ち合わせから施工まで、代表の大工が一貫して担当します。\n\nご在宅しながらのリフォームも安心してお任せください。徹底した養生、清掃でお客様のストレスにならないよう心がけています。", "leadTitle": "住まいをまるごと整える\nリノベーションを、\n大工の手で丁寧に。", "logoId": "9c0706412cd72a46ce894f537fd1f686", "msg": "いろはホームは、完全自社施工の小さな会社です。大工である私が、打ち合わせから施工、アフターサービスまでを一貫して担当し、信頼できる専門業者と力を合わせて仕上げます。だからこそ、価格と工期には自信があります。\n\n大手リノベーション会社の下請けとして多くの現場を経験してきたことから、ご提案の力にも自信を持っています。直前のご変更や、ご予算に合わせた工事にも、お客様に寄り添って柔軟に対応いたします。\n\nまだまだ若輩者ではありますが、真摯な施工と技術には自信があります。住まいのことなら、どうぞお気軽にご相談ください。", "msgImageId": "", "msgName": "齊藤 宏典", "msgNameEn": "", "msgRole": "代表", "msgTitle": "お客様に、若いエネルギーを届けます。", "name": "株式会社 いろはホーム", "nameEn": "IROHA HOME", "offices": [{"addr": "神奈川県横須賀市武 1-17-30", "label": "本店", "zip": "238-0313"}, {"addr": "神奈川県横須賀市武 3-11-1", "label": "作業場", "zip": "238-0313"}], "overview": [{"k": "会社名", "v": "株式会社 いろはホーム"}, {"k": "代表者", "v": "齊藤 宏典"}, {"k": "設立", "v": "令和3年（2021年）4月1日"}, {"k": "本店", "v": "〒238-0313 神奈川県横須賀市武 1-17-30"}, {"k": "作業場", "v": "〒238-0313 神奈川県横須賀市武 3-11-1"}, {"k": "TEL / FAX", "v": "046-815-7149"}, {"k": "携帯", "v": "090-6183-2276"}, {"k": "事業内容", "v": "リノベーション工事、増改築工事、新築注文住宅工事、事務所内装工事、店舗・クリニック内装工事、内装工事、屋根・雨樋工事、水回り・設備・電設工事、塗装工事、古民家改修工事、その他住宅に関すること"}, {"k": "建設業許可", "v": "神奈川県知事 許可（般-3）第88896号"}, {"k": "保有資格", "v": "2級建築士"}, {"k": "加入保険", "v": ""}, {"k": "対応エリア", "v": "神奈川県を中心に、その近郊"}], "policyDate": "", "recruit": [{"k": "勤務地", "v": "各工事現場（神奈川県およびその近郊）"}, {"k": "選考の流れ", "v": "ご応募 → 面接（1〜2回）→ 内定"}, {"k": "応募方法", "v": "お問い合わせフォーム（ご相談の種類「採用への応募」）またはお電話でご連絡ください。"}], "recruitLead": "いろはホームは、神奈川県横須賀市を拠点に、マンション・戸建の全面リノベーションや増改築、戸建住宅の新築まで、住まい全体を整える工事を手がける工務店です。\n\nお客様が住みながら工事を進めることも多いからこそ、ていねいな養生と清掃、気持ちのよい現場づくりを大切にしています。経験を活かしたい方も、これから技術を身につけたい方も、まずはお気軽にご相談ください。", "recruitNote": "※ドラフトの例文です。待遇などの内容は確定後に差し替えます。", "recruitTitle": "地域の住まいを、\n一緒につくる仲間を募集しています。", "repCareer": [{"t": "横須賀市で大工の修行を積む", "y": ""}, {"t": "個人事業として独立、齊藤工務店を立ち上げ", "y": "平成27年"}, {"t": "2級建築士試験に合格", "y": "令和2年度"}, {"t": "株式会社いろはホームを設立", "y": "令和3年4月"}, {"t": "神奈川県知事許可を取得", "y": "令和3年8月"}], "repProfile": "横須賀市で大工の修行を積み、平成27年に齊藤工務店として独立。令和2年度に2級建築士試験に合格し、令和3年4月に株式会社いろはホームを設立しました。\n\nいまも大工として現場に立ちながら、打ち合わせから施工、アフターサービスまでを自ら担当しています。", "tel": "090-6183-2276", "telNote": "お電話でお気軽にご相談ください"});
+let W = {"wmx79wehu": {"id": "wmx79wehu", "area": "66", "body": "", "building": "団地", "cat": "apartment", "coverId": "0bcd8642f2039a62b203eb75ec044f32", "date": "2021.3", "images": ["0bcd8642f2039a62b203eb75ec044f32", "60fff78b8428b0f3c2be1eab158803ba", "947799866d5bbc40f47df0dbc1f55b5e", "758089523c37283d1972db9079afe48d", "2075a86496017e17e2ac7b524b4b563e", "24d1789bc976c1b810fb4e6f8c49fad7"], "layout": "1LDK", "location": "横浜市", "month": "3", "order": -1, "pairs": [{"a": "758089523c37283d1972db9079afe48d", "b": "4be6da430022d8bf9faaef19ade62dfa", "c": "", "t": {"r": 0, "s": 1, "x": 0, "y": 0}}], "period": "", "published": true, "scope": "フルリノベーション", "title": "団地のフルリノベーション", "year": "2021"}};               // works by id
+let db=null, assets=null, canEdit=false, loaded=false;
+let route = parse(location.hash);
+let etab = "base", selW = null;
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const paras = s => String(s||"").split(/\n\s*\n/).filter(x=>x.trim()).map(p=>`<p>${esc(p.trim()).replace(/\n/g,"<br>")}</p>`).join("");
+const br = s => esc(s).replace(/\n/g,"<br>");
+const blob = id => id ? "images/" + encodeURIComponent(id) + (id==="9c0706412cd72a46ce894f537fd1f686" ? ".png" : ".jpg") : "";
+const img = (id, label, cls="im") => id ? `<img class="${cls}" src="${blob(id)}" alt="" loading="lazy">` : `<div class="ph">${esc(label)}</div>`;
+const lk = (to, inner, cls="") => `<a class="${cls}" href="#${to}" data-go="${to}">${inner}</a>`;
+const telHref = t => "tel:" + String(t||"").replace(/[^\d+]/g,"");
+function toast(m){ const t=$("#toast"); t.textContent=m; t.hidden=false; clearTimeout(toast.t); toast.t=setTimeout(()=>t.hidden=true,2400); }
+
+function parse(h){
+  const p = String(h||"").replace(/^#\/?/,"");
+  if (p==="works") return {p:"works", cat:""};
+  if (p.startsWith("works-")) return {p:"works", cat:p.slice(6)};
+  if (p.startsWith("w-")) return {p:"detail", id:p.slice(2)};
+  if (["about","contact","privacy","guide","recruit"].includes(p)) return {p};
+  return {p:"home"};
+}
+// crop: c = {x,y,w,h} as fractions of the photo; the frame takes the after photo's cropped shape
+const okC = c => c && c.w > 0 && c.h > 0;
+const cropCss = c => `left:${(-c.x/c.w*100).toFixed(4)}%;top:${(-c.y/c.h*100).toFixed(4)}%;width:${(100/c.w).toFixed(4)}%;height:${(100/c.h).toFixed(4)}%`;
+const frameAR = x => okC(x.ca) && x.ad ? (x.ca.w*x.ad[0])/(x.ca.h*x.ad[1]) : 0;
+const tfOf = t => t ? `translate(${+t.x||0}%,${+t.y||0}%) rotate(${+t.r||0}deg) scale(${+t.s||1})` : "none";
+const ymOf = w => w.year ? w.year + (w.month ? "."+w.month : "") : (w.date||"");
+const ymKey = w => w.year ? w.year+"-"+String(w.month||0).padStart(2,"0") : String(w.date||"");
+const works = (all) => Object.values(W).filter(w=> all || w.published!==false).sort((a,b)=>(a.order??0)-(b.order??0) || ymKey(b).localeCompare(ymKey(a)));
+
+// ---------- site ----------
+function logo(){
+  return S.logoId ? `<img src="${blob(S.logoId)}" alt="${esc(S.name)}">` : `<b>${esc(S.nameEn||"IROHA HOME")}</b><span>${esc((S.name||"").replace(/^株式会社\s*/,""))}</span>`;
+}
+function card(w){
+  const c = catOf(w.cat);
+  return `<a class="card" href="#w-${esc(w.id)}" data-go="w-${esc(w.id)}"><div class="cim">${img(w.coverId,"PHOTO","")}</div>
+    <div class="cm"><span class="sm">${esc(c[1])}</span><span class="sm">${esc(w.location||"")}</span></div>
+    <div class="ct">${esc(w.title||"（無題）")}</div></a>`;
+}
+function render(){
+  const r = route, over = r.p==="home" || r.p==="detail";
+  const head = `<header class="hd ${over?"over":""}"><a class="logo" href="#top" data-go="">${logo()}</a></header>`;
+  let body = "";
+  if (r.p==="home"){
+    const list = works(false);
+    body = `<section class="hero">${img(S.heroId,"TOP IMAGE  2560 × 1600")}
+      <div class="hcap"><p class="hcopy">${esc(S.heroCopy)}</p>${S.heroSub?`<p class="hsub">${esc(S.heroSub)}</p>`:""}</div><div class="scroll">SCROLL</div></section>
+      <div class="wrap">
+        <section class="intro"><h1>${br(S.leadTitle)}</h1><div class="lead">${paras(S.lead)}${areaOf()?`<p class="areaLine">対応エリア：${esc(areaOf())}</p>`:""}</div></section>
+        <section class="sec"><div class="sh"><h2>Works<small>施工事例</small></h2>${lk("works","View all →","more")}</div>
+          ${list.length?`<div class="grid">${list.slice(0,6).map(card).join("")}</div>`:`<div class="empty">施工事例は準備中です</div>`}</section>
+        <section class="sec"><div class="sh"><h2>Service<small>事業内容</small></h2></div>
+          <ul class="svc">${CATS.map((c,i)=>{ const n=list.filter(w=>w.cat===c[0]).length;
+            return `<li><a href="#works-${c[0]}" data-go="works-${c[0]}"><span class="n">${String(i+1).padStart(2,"0")}</span><span class="j">${esc(c[1])}</span><span class="e">${esc(c[2])}</span><span class="c">${n?n+" works":""}</span><span class="ar">→</span></a></li>`; }).join("")}</ul></section>
+        <section class="sec"><div class="sh"><h2>Flow<small>リフォームの流れ</small></h2>${lk("guide","よくある質問 →","more")}</div>${flowHtml()}</section>
+        <section class="two"><div class="sm">Company</div><div>
+          <dl class="dl"><div><dt>会社名</dt><dd>${esc(S.name)}</dd></div>${(S.offices||[]).map(o=>`<div><dt>${esc(o.label)}</dt><dd>${o.zip?"〒"+esc(o.zip)+" ":""}${esc(o.addr)}</dd></div>`).join("")}
+          ${S.tel?`<div><dt>電話</dt><dd><a href="${telHref(S.tel)}">${esc(S.tel)}</a></dd></div>`:""}</dl>
+          ${lk("about","会社情報を見る →","go")}</div></section>
+        <section class="sec">${cta()}</section>
+      </div>`;
+  }
+  else if (r.p==="about"){
+    const ov = (S.overview||[]).filter(x=>x.k&&x.v);
+    const hi = (S.history||[]).filter(x=>x.y||x.t);
+    body = `<div class="wrap top"><h1 class="pt">Company<small>会社情報</small></h1>
+      ${S.msgName?`<section class="repw"><figure style="margin:0">${S.msgImageId?`<img class="pimg" src="${blob(S.msgImageId)}" alt="${esc(S.msgRole+" "+S.msgName)}">`:`<div class="ph">PORTRAIT  4:5</div>`}</figure>
+        <div><div class="sm role">Representative｜${esc(S.msgRole)}</div><h2 class="nm">${esc(S.msgName)}</h2>${S.msgNameEn?`<div class="ne">${esc(S.msgNameEn)}</div>`:""}
+          ${S.repProfile?`<div class="txt">${paras(S.repProfile)}</div>`:""}
+          ${(S.repCareer||[]).filter(x=>x.t).length?`<ol class="tl">${S.repCareer.filter(x=>x.t).map(x=>`<li><span>${esc(x.y)}</span><span>${br(x.t)}</span></li>`).join("")}</ol>`:""}</div></section>`:""}
+      ${S.msg||S.msgTitle?`<section class="two msg"><div class="sm">Message</div><div>
+        ${S.msgTitle?`<h2>${br(S.msgTitle)}</h2>`:""}
+        <div class="txt">${paras(S.msg)}</div>${S.msgName?`<div class="sign">${esc(S.msgRole)}<b>${esc(S.msgName)}</b></div>`:""}</div></section>`:""}
+      <section class="two"><div class="sm">Profile</div><dl class="dl">${ov.map(x=>`<div><dt>${esc(x.k)}</dt><dd>${br(x.v)}</dd></div>`).join("")}</dl></section>
+      ${hi.length?`<section class="two"><div class="sm">History</div><ol class="tl">${hi.map(x=>`<li><span>${esc(x.y)}</span><span>${br(x.t)}</span></li>`).join("")}</ol></section>`:""}
+      <section class="two"><div class="sm">Access</div><div class="offices">${(S.offices||[]).map(o=>{ const q=encodeURIComponent(o.addr||"");
+        return `<div class="of"><h3>${esc(o.label)}</h3><p>${o.zip?"〒"+esc(o.zip)+"<br>":""}${esc(o.addr)}</p>
+          <div class="map"><span class="sm">Map</span><span>${esc(o.addr)}</span><span>公開版ではここにGoogleマップが入ります</span></div>
+          <a class="go" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Google マップで開く ↗</a></div>`; }).join("")}</div></section>
+      <section class="sec">${cta()}</section></div>`;
+  }
+  else if (r.p==="works"){
+    const all = works(false), list = r.cat ? all.filter(w=>w.cat===r.cat) : all;
+    const c = r.cat ? catOf(r.cat) : null;
+    body = `<div class="wrap top"><h1 class="pt">Works<small>施工事例${c?"｜"+esc(c[1]):""}</small></h1>
+      <div class="chips" style="margin-top:72px">${lk("works",`すべて<i>${all.length}</i>`, r.cat?"":"on")}${CATS.map(k=>lk("works-"+k[0],`${esc(k[1])}<i>${all.filter(w=>w.cat===k[0]).length}</i>`, r.cat===k[0]?"on":"")).join("")}</div>
+      ${list.length?`<div class="grid">${list.map(card).join("")}</div>`:`<div class="empty">この区分の施工事例は準備中です</div>`}</div>`;
+  }
+  else if (r.p==="detail"){
+    const w = W[r.id];
+    if (!w) body = `<div class="wrap top"><div class="empty">${loaded?"施工事例が見つかりません":"読み込み中…"}</div></div>`;
+    else {
+      const list = works(canEdit), i = list.findIndex(x=>x.id===w.id), c = catOf(w.cat);
+      const prev = i>0?list[i-1]:null, next = i>=0&&i<list.length-1?list[i+1]:null;
+      const area = (()=>{ const a=String(w.area||"").replace(/\s*(㎡|m2|m²|平米)\s*$/i,"").trim(); return a ? (/^[約]?[\d,.]+$/.test(a) ? a+"㎡" : a) : ""; })();
+      const rows = [["区分",c[1]],["所在地",w.location],["工事内容",w.scope],["建物",w.building],["間取り",w.layout],["面積",area],["工期",w.period],["竣工",ymOf(w)]].filter(x=>x[1]);
+      const P = (w.pairs||[]).filter(x=>x.a&&x.b), pairOf = g => P.find(x=>x.a===g), befores = new Set(P.map(x=>x.b));
+      const gal = (w.images||[]).filter(g=>g && !befores.has(g) && (g!==w.coverId || pairOf(g)));
+      const cmp = x => { const ar = frameAR(x); const bc = okC(x.cb);
+        return `<div class="cmp" style="--p:50%"><div class="st${ar?" crp":""}"${ar?` style="aspect-ratio:${ar.toFixed(5)}"`:""}><img class="after" src="${blob(x.a)}" alt="施工後" loading="lazy"${ar?` style="${cropCss(x.ca)}"`:""}><div class="bw"><div class="bt" style="transform:${tfOf(x.t)}"><img class="before${bc?" crp":""}" src="${blob(x.b)}" alt="施工前" loading="lazy"${bc?` style="${cropCss(x.cb)}"`:""}></div></div><span class="lb l">Before</span><span class="lb r">After</span><span class="knob"></span><input type="range" min="0" max="100" value="50" aria-label="施工前と施工後を見比べる"></div>${x.c?`<figcaption>${esc(x.c)}</figcaption>`:""}</div>`; };
+      body = `<section class="dhero">${img(w.coverId,"COVER  2400 × 1600")}<div class="hcap"><div class="sm">${esc(c[2])}${w.location?"　⊙ "+esc(w.location):""}</div><h1>${esc(w.title||"（無題）")}</h1></div></section>
+        <div class="wrap"><section class="two"><dl class="dl">${rows.map(x=>`<div><dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join("")}</dl><div class="txt">${paras(w.body)}</div></section>
+        ${gal.length?`<div class="gal">${gal.map((g,k)=>{ const pr=pairOf(g); return pr ? `<figure class="g${k%4} wide">${cmp(pr)}</figure>` : `<figure class="g${k%4}">${img(g,"")}</figure>`; }).join("")}</div>`:""}
+        <nav class="pn"><span>${prev?lk("w-"+prev.id,"← "+esc(prev.title||"前へ")):""}</span>${lk("works","一覧へ")}<span>${next?lk("w-"+next.id,esc(next.title||"次へ")+" →"):""}</span></nav></div>`;
+    }
+  }
+  else if (r.p==="guide"){
+    const fq = faqs();
+    body = `<div class="wrap top"><h1 class="pt">Flow &amp; FAQ<small>リフォームの流れとよくある質問</small></h1>
+      <section class="sec" style="padding-top:120px"><div class="sh"><h2>Flow<small>リフォームの流れ</small></h2></div>${flowHtml()}</section>
+      <section class="two"><div class="sm">FAQ</div><div class="faq">${fq.length?fq.map(x=>`<details><summary>${esc(x.q)}</summary><div class="a"><div>${paras(x.a)}</div></div></details>`).join(""):`<div class="empty">準備中です</div>`}</div></section>
+      <section class="sec">${cta()}</section></div>`;
+  }
+  else if (r.p==="recruit"){
+    const jobs = (S.jobs||[]).filter(j=>j.title && j.open!==false);
+    const common = (S.recruit||[]).filter(x=>x.k&&x.v);
+    const dl = rows => `<dl class="dl">${rows.filter(x=>x.k&&x.v).map(x=>`<div><dt>${esc(x.k)}</dt><dd>${br(x.v)}</dd></div>`).join("")}</dl>`;
+    body = `<div class="wrap top"><h1 class="pt">Recruit<small>採用情報</small></h1>
+      ${S.recruitLead||S.recruitTitle?`<section class="intro"><h2>${br(S.recruitTitle)}</h2><div class="lead">${paras(S.recruitLead)}</div></section>`:""}
+      ${jobs.length?jobs.map((j,i)=>`<section class="two job"><div class="sm">Job ${String(i+1).padStart(2,"0")}</div><div><h3>${esc(j.title)}</h3>${j.en?`<div class="je">${esc(j.en)}</div>`:""}${j.lead?`<div class="lead">${paras(j.lead)}</div>`:""}${dl(j.rows||[])}</div></section>`).join(""):`<section class="two"><div class="sm">Jobs</div><div class="empty">現在募集している職種はありません</div></section>`}
+      ${common.length?`<section class="two"><div class="sm">Common</div>${dl(common)}</section>`:""}
+      <section class="two"><div class="sm">Entry</div><div>${lk("contact","応募・お問い合わせ <span class='en'>→</span>","btn-o")}${S.recruitNote?`<p class="rnote">${esc(S.recruitNote)}</p>`:""}</div></section></div>`;
+  }
+  else if (r.p==="privacy"){
+    body = `<div class="wrap top"><h1 class="pt">Privacy Policy<small>プライバシーポリシー</small></h1>
+      <section class="two"><div class="sm">Policy</div><div class="pol">${policyHtml(S.policy)}
+        <p class="pdate">${S.policyDate?esc(S.policyDate)+"<br>":""}${esc(S.name)}</p></div></section></div>`;
+  }
+  else if (r.p==="contact"){
+    body = `<div class="wrap top"><h1 class="pt">Contact<small>お問い合わせ</small></h1>
+      <section class="intro"><h2>お気軽にご相談ください</h2><div class="lead">${paras(S.contactLead)}</div></section>
+      <section class="two"><div class="sm">Tel</div><div><a class="cta-t" href="${telHref(S.tel)}"><span class="en" style="font-weight:300;font-size:clamp(30px,3.6vw,52px);letter-spacing:.04em;line-height:1.1;display:block">${esc(S.tel)}</span></a><div style="color:var(--m);font-size:12.5px;margin-top:12px">${esc(S.telNote)}</div>
+        ${S.email?`<p style="margin-top:28px"><a class="go" href="mailto:${esc(S.email)}">${esc(S.email)}</a></p>`:""}</div></section>
+      <section class="two"><div class="sm">Form</div><form class="form" id="cform" >
+        <label>お名前<em>※</em><input name="name" autocomplete="name" required></label>
+        <label>メールアドレス<em>※</em><input name="email" type="email" autocomplete="email" required></label>
+        <label>電話番号<input name="phone" type="tel" autocomplete="tel"></label>
+        <label>ご住所（工事予定地）<input name="address" autocomplete="street-address"></label>
+        <label>ご相談の種類<select name="type"><option value="">選択してください</option>${CATS.map(c=>`<option>${esc(c[1])}</option>`).join("")}<option>採用への応募</option><option>その他</option></select></label>
+        <label>工事の範囲<select name="scope"><option value="">選択してください</option><option>全面リノベーション（間取りの変更を含む）</option><option>複数の部屋・設備をまとめて改修</option><option>部分的な改修（1か所のみ）</option><option>新築</option><option>その他・未定</option></select></label>
+        <label>ご予算の目安<select name="budget"><option value="">選択してください</option><option>500万円未満</option><option>500万〜1,000万円</option><option>1,000万〜2,000万円</option><option>2,000万円以上</option><option>未定</option></select></label>
+        <label>ご相談内容<em>※</em><textarea name="message" required></textarea></label>
+        <label class="agree"><input type="checkbox" name="agree" required><span>${lk("privacy","プライバシーポリシー")} に同意します</span></label>
+        <button type="submit" disabled>SEND</button>
+        <div class="fmsg" id="fmsg">${S.formUrl?"":"※ ドラフトのため送信先は未設定です（公開時に設定します）"}</div>
+      </form></section></div>`;
+  }
+  const foot = `<footer class="ft"><div><a class="logo" href="#top" data-go="">${logo()}</a>
+      <div class="addr">${areaOf()?`<p><b>対応エリア</b>${esc(areaOf())}</p>`:""}${(S.offices||[]).map(o=>`<p><b>${esc(o.label)}</b>${o.zip?"〒"+esc(o.zip)+" ":""}${esc(o.addr)}</p>`).join("")}${S.tel?`<p><b>電話</b><a href="${telHref(S.tel)}">${esc(S.tel)}</a></p>`:""}</div></div>
+    <nav>${[["","Home","トップ"],["about","Company","会社情報"],["works","Works","施工事例"],["guide","Flow & FAQ","流れ・よくある質問"],["recruit","Recruit","採用情報"],["contact","Contact","お問い合わせ"]].map(x=>`<a href="#${x[0]||"top"}" data-go="${x[0]}">${x[1]}<span>${x[2]}</span></a>`).join("")}</nav>
+    <nav>${CATS.map(c=>`<a href="#works-${c[0]}" data-go="works-${c[0]}" style="font-family:var(--jp);letter-spacing:.08em;color:var(--m)">${esc(c[1])}</a>`).join("")}</nav>
+    <div class="cp" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap"><span>${esc(S.copyright || "© "+new Date().getFullYear()+" IROHA HOME Co., Ltd.")}</span>${lk("privacy","Privacy Policy")}</div></footer>`;
+  $("#site").innerHTML = head + body + foot;
+  drawNav(); seo();
+  document.title = ({home:"",about:"会社情報｜",works:"施工事例｜",detail:(W[r.id]?.title?W[r.id].title+"｜":""),contact:"お問い合わせ｜",privacy:"プライバシーポリシー｜",guide:"リフォームの流れ・よくある質問｜",recruit:"採用情報｜"}[r.p]||"") + "株式会社いろはホーム｜横須賀のリフォーム・リノベーション";
+}
+const areaOf = () => ((S.overview||[]).find(x=>x.k==="対応エリア")||{}).v || "";
+const flowHtml = () => `<ol class="flow">${(S.flow||[]).filter(x=>x.t).map(x=>`<li><b>${esc(x.t)}</b><p>${esc(x.d)}</p></li>`).join("")}</ol>`;
+const faqs = () => (S.faq||[]).filter(x=>x.q&&x.a);
+function seo(){
+  const o = (S.offices||[])[0] || {}, a = String(o.addr||"");
+  const m = a.match(/^(.*?[都道府県])(.*?[市区町村])(.*)$/) || [];
+  const org = {"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":S.name,"alternateName":S.nameEn,"telephone":S.tel,
+    "address":{"@type":"PostalAddress","postalCode":o.zip||"","addressRegion":m[1]||"","addressLocality":m[2]||"","streetAddress":(m[3]||a).trim(),"addressCountry":"JP"},
+    "description":String(S.lead||"").replace(/\s+/g," ").slice(0,160)};
+  if (areaOf()) org.areaServed = areaOf();
+  const fq = faqs();
+  const put = (id, obj) => { const el = document.getElementById(id); if (el) el.textContent = JSON.stringify(obj).replace(/</g,"\\u003c"); };
+  put("ld-org", org);
+  put("ld-faq", fq.length ? {"@context":"https://schema.org","@type":"FAQPage","mainEntity":fq.map(x=>({"@type":"Question","name":x.q,"acceptedAnswer":{"@type":"Answer","text":x.a}}))} : {});
+}
+function policyHtml(t){
+  return String(t||"").split(/\n\s*\n/).filter(b=>b.trim()).map(b=>{
+    let h="", list=[], txt=[];
+    const flush=()=>{ if(txt.length){ h+=`<p>${txt.map(esc).join("<br>")}</p>`; txt=[]; } if(list.length){ h+=`<ul>${list.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`; list=[]; } };
+    for (const l of b.split("\n")){
+      if (/^##\s*/.test(l)){ flush(); h+=`<h3>${esc(l.replace(/^##\s*/,""))}</h3>`; }
+      else if (/^(・|- )/.test(l)){ if(txt.length){ const k=list; list=[]; flush(); list=k; } list.push(l.replace(/^(・|- )/,"")); }
+      else { if(list.length){ const k=txt; txt=[]; flush(); txt=k; } txt.push(l); }
+    }
+    flush(); return h;
+  }).join("");
+}
+function cta(){
+  return `<div class="cta"><div><div class="sm" style="margin-bottom:18px">Contact</div><a href="${telHref(S.tel)}" class="big">${esc(S.tel)}</a><div class="note">${esc(S.telNote)}</div></div>
+    <div style="display:flex;flex-direction:column;gap:20px;justify-content:flex-end"><div class="lead" style="color:var(--m)">${paras(S.contactLead)}</div>${lk("contact","お問い合わせフォーム <span class='en'>→</span>","btn-o")}</div></div>`;
+}
+function drawNav(){
+  const r = route;
+  $("#nav").innerHTML = [["","Home","トップ"],["about","Company","会社情報"],["works","Works","施工事例"]].map(x=>`<a href="#${x[0]||"top"}" data-go="${x[0]}"><b>${x[1]}</b><span>${x[2]}</span></a>`).join("")
+    + `<div class="sub">${CATS.map(c=>`<a href="#works-${c[0]}" data-go="works-${c[0]}">${esc(c[1])}</a>`).join("")}</div>`
+    + `<a href="#guide" data-go="guide"><b>Flow &amp; FAQ</b><span>流れ・よくある質問</span></a><a href="#recruit" data-go="recruit"><b>Recruit</b><span>採用情報</span></a><a href="#contact" data-go="contact"><b>Contact</b><span>お問い合わせ</span></a>`
+    + (S.tel?`<a class="tel" href="${telHref(S.tel)}" style="border:0;display:block"><small>TEL</small>${esc(S.tel)}</a>`:"");
+}
+function go(to){
+  const h = "#" + (to || "top");
+  route = parse(h); document.body.classList.remove("nav-open");
+  if (location.hash !== h){ try { history.replaceState(null, "", h); } catch(e){} }
+  render(); window.scrollTo(0,0);
+}
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-go]"); if (!a) return;
+  e.preventDefault(); go(a.dataset.go);
+});
+window.addEventListener("hashchange", () => { route = parse(location.hash); render(); });
+$("#mb").onclick = () => document.body.classList.toggle("nav-open");
+document.addEventListener("keydown", e => { if (e.key==="Escape") document.body.classList.remove("nav-open"); });
+document.addEventListener("input", e => { const c=e.target.closest(".cmp"); if (c && e.target.type==="range"){ c.style.setProperty("--p", e.target.value+"%"); return; } const f=e.target.closest("#cform"); if (f) f.querySelector("button").disabled = !f.checkValidity(); });
+document.addEventListener("submit", e => { if (e.target.id!=="cform") return; e.preventDefault(); $("#fmsg").textContent = "ドラフト表示のため送信されません（公開時に送信先を設定します）"; });
+
+// ---------- storage ----------
+const timers = {}, busy = {}, again = {};
+const touched = new Set(); // docs edited in this visit: this page holds the truth for them
+function setSt(k, t){ const s=$("#st"); s.className="ed-st "+(k||""); s.querySelector("span").textContent=t; }
+function save(path, get){
+  if (!db || !canEdit) return;
+  touched.add(path);
+  setSt("saving","保存中…");
+  clearTimeout(timers[path]); timers[path] = setTimeout(()=>{ delete timers[path]; flush(path, get); }, 700);
+}
+async function flush(path, get){
+  if (busy[path]){ again[path] = get; return; }
+  busy[path] = true;
+  try { await db.doc(path).set(JSON.parse(JSON.stringify(get()))); }
+  catch(e){ setSt("err", e && e.code==="quota_exceeded" ? "容量がいっぱいです" : "保存できませんでした"); busy[path]=false; return; }
+  busy[path] = false;
+  if (again[path]){ const g=again[path]; delete again[path]; flush(path, g); return; }
+  if (!Object.keys(timers).length && !Object.values(busy).some(Boolean)) setSt("","保存済み");
+}
+const pendingPath = p => !!timers[p] || !!busy[p] || !!again[p];
+const saveSite = () => { render(); save("site/main", ()=>S); };
+const saveWork = id => { render(); save("works/"+id, ()=>{ const {id:_, ...rest} = W[id]; return rest; }); };
+
+async function init(){
+  render();
+  try { db = await claude.use("db"); } catch(e){ db = null; }
+  if (!db){ loaded = true; render(); return; }
+  try {
+    const u = await claude.use("user");
+    canEdit = !!(u && (await u.canEdit()));
+  } catch(e){ canEdit = false; }
+  if (canEdit){ try { assets = await claude.use("assets"); } catch(e){ assets = null; } $("#edbtn").hidden = false; }
+  db.doc("site/main").onSnapshot(s => {
+    if (touched.has("site/main") || pendingPath("site/main") || s.metadata.hasPendingWrites) return;
+    if (s.exists){ S = {...JSON.parse(JSON.stringify(DEF)), ...s.data()}; }
+    loaded = true; render(); if (!document.body.classList.contains("ed-open")) drawEd();
+  }, () => { loaded = true; render(); });
+  db.collection("works").onSnapshot(q => {
+    if (q.metadata && q.metadata.hasPendingWrites) return;
+    // keep the very same objects for works edited here, so the editor's fields and the saved data never drift apart
+    const next = {};
+    q.docs.forEach(d => { next[d.id] = touched.has("works/"+d.id) && W[d.id] ? W[d.id] : {...d.data(), id:d.id}; });
+    Object.keys(W).forEach(id => { if (touched.has("works/"+id) && !next[id]) next[id] = W[id]; });
+    W = next; loaded = true; render();
+    if (document.body.classList.contains("ed-open") && etab==="works" && !selW) drawEd();
+  }, () => {});
+}
+
+// ---------- editor ----------
+const TABS = [["base","基本"],["top","トップ"],["about","会社情報"],["works","施工事例"],["guide","流れ・FAQ"],["recruit","採用"],["contact","お問い合わせ"],["policy","ポリシー"]];
+// crop tool: drag a box over each photo. The after photo's box sets the frame shape; the before box keeps that shape.
+function loadDims(id){ return new Promise(r => { const i = new Image(); i.onload = () => r([i.naturalWidth, i.naturalHeight]); i.onerror = () => r(null); i.src = blob(id); }); }
+async function openCrop(w, pr){
+  const [ad, bd] = await Promise.all([loadDims(pr.a), loadDims(pr.b)]);
+  if (!ad || !bd){ toast("写真を読み込めませんでした"); return; }
+  const st = { a: okC(pr.ca) ? {...pr.ca} : {x:0,y:0,w:1,h:1}, b: okC(pr.cb) ? {...pr.cb} : null };
+  const D = {a:ad, b:bd};
+  let tab = "a", ratio = null; // after: null = free
+  const arA = () => (st.a.w*ad[0])/(st.a.h*ad[1]);
+  const fit = (dims, R, c) => { // largest box of pixel ratio R centred on c's centre (or the photo)
+    const W=dims[0], H=dims[1]; let wf=1, hf=wf*W/(R*H); if (hf>1){ hf=1; wf=hf*R*H/W; }
+    const cx = c ? c.x+c.w/2 : .5, cy = c ? c.y+c.h/2 : .5;
+    return {w:wf, h:hf, x:Math.min(1-wf, Math.max(0, cx-wf/2)), y:Math.min(1-hf, Math.max(0, cy-hf/2))}; };
+  if (!st.b) st.b = fit(bd, arA());
+  const ov = el("div",{class:"al-ov"});
+  const wrap = el("div",{class:"cr-wrap"}); const im = el("img",{alt:""}); const box = el("div",{class:"cr-box"});
+  ["nw","ne","sw","se"].forEach(k => box.append(el("span",{class:"cr-h "+k,"data-h":k})));
+  wrap.append(im, box);
+  const tabs = el("div",{class:"seg2"}), presets = el("div",{class:"cr-pre"});
+  const info = el("div",{class:"hint"});
+  const draw = () => {
+    const c = st[tab];
+    im.src = blob(tab==="a"?pr.a:pr.b);
+    box.style.left=c.x*100+"%"; box.style.top=c.y*100+"%"; box.style.width=c.w*100+"%"; box.style.height=c.h*100+"%";
+    tabs.innerHTML=""; [["a","施工後"],["b","施工前"]].forEach(([k,l]) => tabs.append(el("button",{type:"button",class:k===tab?"on":"",onclick:()=>{ tab=k; draw(); }},l)));
+    presets.innerHTML="";
+    if (tab==="a"){
+      const R0 = ad[0]/ad[1];
+      [["自由",null],["元の比率",R0],["3:2",1.5],["4:3",4/3],["16:9",16/9],["1:1",1],["縦 3:4",.75]].forEach(([l,R]) => presets.append(el("button",{type:"button",class:"b"+((ratio===R)?" pr":""),onclick:()=>{ ratio=R; if (R) st.a = fit(ad,R,st.a); st.b = fit(bd, arA(), st.b); draw(); }},l)));
+      info.textContent = "施工後の写真で、見せたい範囲を枠で囲んでください。枠の形がスライダーの形になります。";
+    } else info.textContent = "施工前の写真で、施工後と同じ範囲になるように枠を動かしてください（枠の形は施工後に合わせて固定です）。";
+  };
+  // drag / resize in fractions of the photo
+  wrap.addEventListener("pointerdown", e => {
+    e.preventDefault(); const r = im.getBoundingClientRect(); const c = st[tab], o = {...c}; const h = e.target.dataset ? e.target.dataset.h : null;
+    const onBox = h || e.target === box; if (!onBox) return;
+    wrap.setPointerCapture(e.pointerId); const sx=e.clientX, sy=e.clientY; const dims = D[tab];
+    const R = tab==="b" ? arA() : ratio; // pixel ratio to keep, or null
+    const mv = ev => {
+      const dx=(ev.clientX-sx)/r.width, dy=(ev.clientY-sy)/r.height;
+      if (!h){ c.x=Math.min(1-c.w,Math.max(0,o.x+dx)); c.y=Math.min(1-c.h,Math.max(0,o.y+dy)); }
+      else {
+        let x1=o.x, y1=o.y, x2=o.x+o.w, y2=o.y+o.h;
+        if (h.includes("w")) x1=Math.min(x2-.05,Math.max(0,o.x+dx)); else x2=Math.max(x1+.05,Math.min(1,x2+dx));
+        if (h.includes("n")) y1=Math.min(y2-.05,Math.max(0,o.y+dy)); else y2=Math.max(y1+.05,Math.min(1,y2+dy));
+        let wf=x2-x1, hf=y2-y1;
+        if (R){ hf = wf*dims[0]/(R*dims[1]); if (h.includes("n")) { y1 = y2-hf; if (y1<0){ y1=0; hf=y2; wf=hf*R*dims[1]/dims[0]; if(h.includes("w")) x1=x2-wf; } } else { y2=y1+hf; if (y2>1){ hf=1-y1; wf=hf*R*dims[1]/dims[0]; if(h.includes("w")) x1=x2-wf; } } }
+        c.x=x1; c.y=y1; c.w=wf; c.h=hf;
+      }
+      draw();
+    };
+    const up = () => { wrap.removeEventListener("pointermove",mv); wrap.removeEventListener("pointerup",up); if (tab==="a") st.b = fit(bd, arA(), st.b); draw(); };
+    wrap.addEventListener("pointermove",mv); wrap.addEventListener("pointerup",up);
+  });
+  const close = save => { if (save){ pr.ca=st.a; pr.cb=st.b; pr.ad=ad; pr.bd=bd; W[w.id] = w; saveWork(w.id); toast("範囲を保存しました"); } ov.remove(); drawEd(); };
+  ov.append(el("div",{class:"al-box"},
+    el("div",{class:"al-hd"}, el("b",{},"写真の範囲を調整（クロップ）"), info),
+    tabs, presets, el("div",{class:"cr-stage"}, wrap),
+    el("div",{class:"al-ft"}, el("button",{type:"button",class:"b",onclick:()=>{ st.a={x:0,y:0,w:1,h:1}; ratio=null; st.b=fit(bd, arA()); draw(); }},"元に戻す"), el("span",{style:"flex:1"}),
+      el("button",{type:"button",class:"b",onclick:()=>close(false)},"やめる"), el("button",{type:"button",class:"b pr",onclick:()=>close(true)},"保存する"))));
+  document.body.append(ov); draw();
+}
+// aligner: lay the before photo over the after photo and nudge it until they line up
+function openAlign(w, pr){
+  pr.t = Object.assign({s:1,x:0,y:0,r:0}, pr.t||{});
+  const t = pr.t, orig = {...t};
+  let op = 50;
+  const ov = el("div",{class:"al-ov"});
+  const ar = frameAR(pr), bc = okC(pr.cb);
+  const after = el("img",{src:blob(pr.a),alt:""}), bimg = el("img",{src:blob(pr.b),alt:""}), before = el("div",{class:"bf"}, bimg);
+  if (ar) after.setAttribute("style", cropCss(pr.ca)+";position:absolute;max-width:none;object-fit:fill");
+  if (bc) bimg.setAttribute("style", cropCss(pr.cb)+";position:absolute;max-width:none;object-fit:fill");
+  const stage = el("div",{class:"al-st"}, after, before, el("div",{class:"al-grid"}));
+  if (ar) stage.style.aspectRatio = ar; else if (pr.ad) stage.style.aspectRatio = pr.ad[0]/pr.ad[1];
+  const apply = () => { before.style.transform = tfOf(t); before.style.opacity = op/100; };
+  const slider = (label, key, min, max, step, unit) => {
+    const r = el("input",{type:"range",min,max,step}); r.value = key==="op"?op:t[key];
+    const v = el("span",{class:"al-v"}); const show = () => v.textContent = (key==="op"?op:(+t[key]).toFixed(key==="s"?2:1)) + unit;
+    r.oninput = () => { if (key==="op") op=+r.value; else t[key]=+r.value; apply(); show(); };
+    show(); r._sync = () => { r.value = key==="op"?op:t[key]; show(); };
+    return el("label",{class:"al-row"}, el("span",{},label), r, v);
+  };
+  const rows = [slider("重ねて見る","op",0,100,1,"%"), slider("拡大","s",0.8,1.6,0.01,"倍"), slider("回転","r",-10,10,0.1,"°"), slider("左右","x",-20,20,0.1,"%"), slider("上下","y",-20,20,0.1,"%")];
+  const sync = () => rows.forEach(l=>l.querySelector("input")._sync());
+  // drag on the photo to move it
+  stage.addEventListener("pointerdown", e => { e.preventDefault(); stage.setPointerCapture(e.pointerId); const r=stage.getBoundingClientRect(), sx=e.clientX, sy=e.clientY, x0=t.x, y0=t.y;
+    const mv = ev => { t.x=Math.max(-20,Math.min(20, x0+(ev.clientX-sx)/r.width*100)); t.y=Math.max(-20,Math.min(20, y0+(ev.clientY-sy)/r.height*100)); apply(); sync(); };
+    const up = () => { stage.removeEventListener("pointermove",mv); stage.removeEventListener("pointerup",up); };
+    stage.addEventListener("pointermove",mv); stage.addEventListener("pointerup",up); });
+  const close = save => { if (save){ ch2(); } else { Object.assign(t, orig); } ov.remove(); drawEd(); };
+  const ch2 = () => { W[w.id] = w; saveWork(w.id); toast("位置・角度を保存しました"); };
+  ov.append(el("div",{class:"al-box"},
+    el("div",{class:"al-hd"}, el("b",{},"位置・角度を合わせる"), el("span",{class:"hint"},"施工前の写真を半透明で重ねています。写真をドラッグして動かすか、下のつまみで合わせてください。動かして端にすき間ができたら、「拡大」を少し上げるとすき間が消えます。")),
+    stage, el("div",{class:"al-ctl"}, ...rows),
+    el("div",{class:"al-ft"}, el("button",{type:"button",class:"b",onclick:()=>{ Object.assign(t,{s:1,x:0,y:0,r:0}); apply(); sync(); }},"元に戻す"), el("span",{style:"flex:1"}),
+      el("button",{type:"button",class:"b",onclick:()=>close(false)},"やめる"), el("button",{type:"button",class:"b pr",onclick:()=>close(true)},"保存する"))));
+  document.body.append(ov); apply();
+}
+if ($("#edbtn")) $("#edbtn").onclick = () => { document.body.classList.add("ed-open"); drawEd(); };
+if ($("#edx")) $("#edx").onclick = () => { document.body.classList.remove("ed-open"); };
+function el(tag, attrs={}, ...kids){ const e=document.createElement(tag); for (const [k,v] of Object.entries(attrs)){ if (k.startsWith("on")) e[k]=v; else if (k==="class") e.className=v; else if (v!==false && v!=null) e.setAttribute(k, v===true?"":v); } for (const c of kids.flat()) if (c!=null) e.append(c.nodeType?c:document.createTextNode(c)); return e; }
+function fld(label, obj, key, opt={}, onChange){
+  const inp = opt.area ? el("textarea",{rows:opt.rows||5}) : opt.options ? el("select",{}, opt.options.map(o=>el("option",{value:o[0]},o[1]))) : el("input",{type:opt.type||"text",placeholder:opt.ph||""});
+  inp.value = obj[key] ?? "";
+  inp[opt.options?"onchange":"oninput"] = () => { obj[key] = inp.value; onChange(); };
+  return el("label",{class:"f"}, el("span",{},label), inp, opt.hint?el("div",{class:"hint"},opt.hint):null);
+}
+async function upload(file){
+  if (!assets){ toast("この表示では写真をアップロードできません"); return null; }
+  if (!/^image\//.test(file.type)){ toast("画像ファイルを選んでください"); return null; }
+  setSt("saving","写真をアップロード中…");
+  try { const r = await assets.upload(file); setSt("","保存済み"); return r.id; }
+  catch(e){ setSt("err","アップロードできませんでした"); toast("アップロードできませんでした（20MBまで）"); return null; }
+}
+function upl(label, obj, key, onChange, size){
+  const box = el("div",{class:"up"});
+  const draw = () => { box.innerHTML=""; const th=el("div",{class:"th"}); if (obj[key]) th.style.backgroundImage=`url("${blob(obj[key])}")`;
+    const inp = el("input",{type:"file",accept:"image/*","aria-label":label});
+    inp.onchange = async () => { const f=inp.files[0]; if (!f) return; const id=await upload(f); if (id){ obj[key]=id; onChange(); draw(); } };
+    box.append(th, el("div",{class:"tx"}, el("b",{}, obj[key]?"写真を差し替える":"写真を選ぶ"), size||"タップまたはドロップ"), inp); };
+  draw();
+  const wrap = el("div",{class:"f"}, el("span",{},label), box);
+  if (obj[key]) wrap.append(el("button",{class:"b",onclick:()=>{ obj[key]=""; onChange(); drawEd(); }},"写真を外す"));
+  return wrap;
+}
+function rows(label, arr, cols, onChange, addLabel){
+  const box = el("div",{class:"f"}, el("span",{},label));
+  const list = el("div",{style:"display:flex;flex-direction:column;gap:6px"});
+  const draw = () => { list.innerHTML=""; arr.forEach((r,i)=>{
+    const line = el("div",{class:"rr"+(cols.length===3?" three":"")});
+    cols.forEach(c => { const inp=el("input",{placeholder:c[1]}); inp.value=r[c[0]]||""; inp.oninput=()=>{ r[c[0]]=inp.value; onChange(); }; line.append(inp); });
+    line.append(el("button",{"aria-label":"削除",title:"削除",onclick:()=>{ arr.splice(i,1); onChange(); draw(); }},"×"));
+    list.append(line); }); };
+  draw();
+  box.append(list, el("button",{class:"b",onclick:()=>{ arr.push(Object.fromEntries(cols.map(c=>[c[0],""]))); onChange(); draw(); }}, addLabel||"＋ 行を追加"));
+  return box;
+}
+let edKey = "";
+function pickFile(cb){ const i = document.createElement("input"); i.type="file"; i.accept="image/*"; i.onchange = () => { if (i.files[0]) cb(i.files[0]); }; i.click(); }
+function drawEd(){
+  if (etab !== "works") touched.add("site/main");
+  const key = etab + "|" + (selW||""), keep = key === edKey ? $("#ebody").scrollTop : 0; edKey = key;
+  $("#etabs").innerHTML = "";
+  TABS.forEach(([k,l]) => $("#etabs").append(el("button",{class:etab===k?"on":"",onclick:()=>{ etab=k; selW=null; drawEd(); if (k==="about") go("about"); else if (k==="works") go("works"); else if (k==="contact") go("contact"); else if (k==="policy") go("privacy"); else if (k==="guide"||k==="recruit") go(k); else go(""); }}, l)));
+  const B = $("#ebody"); B.innerHTML = "";
+  const ch = saveSite;
+  if (etab==="base"){
+    B.append(el("h4",{},"会社名・ロゴ"), fld("会社名", S, "name", {}, ch), fld("英字表記（ロゴ文字）", S, "nameEn", {}, ch),
+      upl("ロゴ画像（いろはホームさんの今のロゴ）", S, "logoId", ch, "横長の透過PNG。写真の上では白く反転して表示します"),
+      el("h4",{},"事業所"), rows("本店・作業場など", S.offices = S.offices||[], [["label","名称"],["zip","郵便番号"],["addr","住所"]], ch, "＋ 事業所を追加"),
+      el("h4",{},"フッター"), fld("コピーライト表記", S, "copyright", {ph:"© 2026 IROHA HOME Co., Ltd."}, ch));
+  }
+  else if (etab==="top"){
+    B.append(el("h4",{},"メイン画像"), upl("トップの写真", S, "heroId", ch, "横長 2560×1600px 程度"),
+      fld("キャッチコピー（英）", S, "heroCopy", {}, ch), fld("サブコピー", S, "heroSub", {}, ch),
+      el("h4",{},"導入文"), fld("見出し（改行可）", S, "leadTitle", {area:true,rows:3}, ch), fld("本文（空行で段落）", S, "lead", {area:true,rows:7}, ch),
+      el("div",{class:"hint"},"施工事例と事業内容の一覧は、施工事例タブの内容から自動で並びます。"));
+  }
+  else if (etab==="about"){
+    B.append(el("h4",{},"代表のプロフィール"),
+      el("div",{style:"display:grid;grid-template-columns:1fr 1fr;gap:8px"}, fld("肩書き", S, "msgRole", {}, ch), fld("お名前", S, "msgName", {}, ch)),
+      fld("ローマ字（任意）", S, "msgNameEn", {ph:"Hironori Saito"}, ch),
+      upl("顔写真", S, "msgImageId", ch, "縦長 4:5 で表示します"),
+      fld("プロフィール文（空行で段落）", S, "repProfile", {area:true,rows:5}, ch),
+      rows("経歴", S.repCareer = S.repCareer||[], [["y","年"],["t","出来事"]], ch, "＋ 経歴を追加"),
+      el("h4",{},"代表メッセージ"), fld("見出し", S, "msgTitle", {area:true,rows:2,}, ch), fld("本文（空行で段落）", S, "msg", {area:true,rows:9}, ch),
+      el("h4",{},"会社概要"), rows("項目と内容（空の行は表示されません）", S.overview = S.overview||[], [["k","項目"],["v","内容"]], ch, "＋ 項目を追加"),
+      el("h4",{},"沿革"), rows("年と出来事", S.history = S.history||[], [["y","年"],["t","出来事"]], ch, "＋ 沿革を追加"),
+      el("div",{class:"hint"},"アクセスの住所は「基本」タブの事業所から表示されます。"));
+  }
+  else if (etab==="contact"){
+    B.append(fld("電話番号", S, "tel", {}, ch), fld("電話の補足（受付時間など）", S, "telNote", {}, ch), fld("メールアドレス（任意）", S, "email", {type:"email"}, ch),
+      fld("お問い合わせの案内文", S, "contactLead", {area:true,rows:4}, ch),
+      fld("フォームの送信先URL", S, "formUrl", {ph:"https://formspree.io/f/…", hint:"公開時に設定します。空のあいだは送信ボタンが押せません。"}, ch));
+  }
+  else if (etab==="guide"){
+    B.append(el("h4",{},"リフォームの流れ"), rows("各ステップ（上から順に表示）", S.flow = S.flow||[], [["t","見出し"],["d","説明"]], ch, "＋ ステップを追加"),
+      el("h4",{},"よくある質問"), rows("質問と答え（答えが空の質問は表示されません）", S.faq = S.faq||[], [["q","質問"],["a","答え"]], ch, "＋ 質問を追加"),
+      el("div",{class:"hint"},"「お見積りは無料ですか？」「対応エリアはどこですか？」は、いろはホームさんに確認して答えを入れると表示されます。"));
+  }
+  else if (etab==="recruit"){
+    S.jobs = S.jobs || [];
+    B.append(el("h4",{},"ページの導入"), fld("見出し（改行可）", S, "recruitTitle", {area:true,rows:2}, ch), fld("案内文（空行で段落）", S, "recruitLead", {area:true,rows:5}, ch),
+      el("h4",{},"募集職種"));
+    S.jobs.forEach((j,i) => {
+      const op = el("input",{type:"checkbox"}); op.checked = j.open!==false; op.onchange = () => { j.open = op.checked; ch(); };
+      const box = el("details",{style:"border:1px solid #D3D9E0;border-radius:6px;padding:10px 12px"},
+        el("summary",{style:"cursor:pointer;font-weight:600"}, `${i+1}. ${j.title||"（職種名なし）"}${j.open===false?"（非公開）":""}`),
+        el("div",{style:"display:flex;flex-direction:column;gap:12px;margin-top:12px"},
+          el("label",{class:"chk"}, op, "この職種を募集中として表示する"),
+          fld("職種名", j, "title", {ph:"例：現場管理者"}, ch), fld("英字（任意）", j, "en", {ph:"Construction Manager"}, ch),
+          fld("職種の紹介文", j, "lead", {area:true,rows:4}, ch),
+          rows("募集要項（内容が空の項目は表示されません）", j.rows = j.rows||[], [["k","項目"],["v","内容（改行可）"]], ch, "＋ 項目を追加"),
+          el("div",{style:"display:flex;gap:8px"},
+            el("button",{class:"b",onclick:()=>{ if(i>0){ [S.jobs[i-1],S.jobs[i]]=[S.jobs[i],S.jobs[i-1]]; ch(); drawEd(); } }},"↑ 上へ"),
+            el("button",{class:"b dg",onclick:()=>{ S.jobs.splice(i,1); ch(); drawEd(); }},"この職種を削除"))));
+      B.append(box);
+    });
+    B.append(el("button",{class:"b pr",onclick:()=>{ S.jobs.push({title:"",en:"",lead:"",open:true,rows:[{k:"仕事内容",v:""},{k:"応募資格",v:""},{k:"雇用形態",v:""},{k:"給与",v:""},{k:"勤務時間",v:""},{k:"休日・休暇",v:""},{k:"待遇・福利厚生",v:""}]}); ch(); drawEd(); }},"＋ 職種を追加"),
+      el("h4",{},"共通の情報"), rows("勤務地・選考の流れ・応募方法など", S.recruit = S.recruit||[], [["k","項目"],["v","内容"]], ch, "＋ 項目を追加"),
+      fld("ページ下の注記（任意）", S, "recruitNote", {ph:"※掲載内容は例文です"}, ch));
+  }
+  else if (etab==="policy"){
+    B.append(fld("制定日・改定日（任意）", S, "policyDate", {ph:"2027年1月1日 制定"}, ch),
+      fld("本文", S, "policy", {area:true,rows:22}, ch),
+      el("div",{class:"hint"},"「## 」で始まる行は見出し、「・」で始まる行は箇条書きになります。空行で段落を分けます。"));
+  }
+  else if (etab==="works") drawWorks(B);
+  B.scrollTop = keep;
+}
+function drawWorks(B){
+  if (selW && W[selW]){ drawWork(B, W[selW]); return; }
+  const list = works(true);
+  B.append(el("button",{class:"b pr",onclick:addWork},"＋ 施工事例を追加"));
+  const wl = el("div",{class:"wl"});
+  if (!list.length) wl.append(el("div",{style:"padding:18px;color:#5B646E;text-align:center"},"まだありません"));
+  list.forEach((w,i) => {
+    const th = el("div",{class:"th"}); if (w.coverId) th.style.backgroundImage = `url("${blob(w.coverId)}")`;
+    const mv = el("div",{class:"mv"},
+      el("button",{title:"上へ","aria-label":"上へ",onclick:e=>{ e.stopPropagation(); move(list,i,-1); }},"↑"),
+      el("button",{title:"下へ","aria-label":"下へ",onclick:e=>{ e.stopPropagation(); move(list,i,1); }},"↓"));
+    const it = el("div",{class:"it",onclick:()=>{ selW=w.id; drawEd(); go("w-"+w.id); }}, th,
+      el("div",{class:"t"}, w.title||"（無題）", el("small",{}, catOf(w.cat)[1] + (w.published===false?"・非公開":""))), mv);
+    wl.append(it);
+  });
+  B.append(wl, el("div",{class:"hint"},"↑↓ の順番がサイトの並び順になります。"));
+}
+function move(list, i, d){
+  const j = i + d; if (j<0 || j>=list.length) return;
+  [list[i], list[j]] = [list[j], list[i]];
+  list.forEach((w,k) => { if (w.order !== k){ w.order = k; saveWork(w.id); } });
+  drawEd();
+}
+async function addWork(){
+  const id = "w" + Date.now().toString(36);
+  const min = Math.min(0, ...works(true).map(w=>w.order??0));
+  W[id] = {id, pairs:[], layout:"", area:"", year:"", month:"", title:"", cat: (route.p==="works" && route.cat) || "apartment", location:"", scope:"", building:"", period:"", date:"", body:"", coverId:"", images:[], order:min-1, published:false};
+  saveWork(id); selW = id; drawEd(); go("w-"+id);
+}
+function drawWork(B, w){
+  touched.add("works/"+w.id);
+  const ch = () => { W[w.id] = w; saveWork(w.id); };
+  B.append(el("button",{class:"b",onclick:()=>{ selW=null; drawEd(); go("works"); }},"← 一覧に戻る"));
+  const pub = el("input",{type:"checkbox"}); pub.checked = w.published!==false; pub.onchange = () => { w.published = pub.checked; ch(); };
+  B.append(el("label",{class:"chk"}, pub, "サイトに公開する"),
+    fld("タイトル", w, "title", {ph:"例：築40年マンションのフルリノベーション"}, ch),
+    fld("区分", w, "cat", {options:CATS.map(c=>[c[0],c[1]])}, ch),
+    el("div",{style:"display:grid;grid-template-columns:1fr 1fr;gap:8px"}, fld("所在地", w, "location", {ph:"横須賀市"}, ch), (()=>{ const now=new Date().getFullYear(); const ys=[["",""]]; for(let y=now+1;y>=1990;y--) ys.push([String(y),y+"年"]); const ms=[["",""]]; for(let m=1;m<=12;m++) ms.push([String(m),m+"月"]);
+      if (!w.year && /^(\d{4})[.\/年-]?(\d{1,2})?/.test(w.date||"")){ const mm=(w.date||"").match(/^(\d{4})[.\/年-]?(\d{1,2})?/); w.year=mm[1]; w.month=mm[2]?String(+mm[2]):""; }
+      return el("div",{style:"display:grid;grid-template-columns:1fr 1fr;gap:6px"}, fld("竣工（年）", w, "year", {options:ys}, ch), fld("竣工（月）", w, "month", {options:ms}, ch)); })()),
+    fld("工事内容", w, "scope", {ph:"全面改修／水回り一新"}, ch),
+    el("div",{style:"display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px"}, fld("建物", w, "building", {ph:"マンション"}, ch), fld("間取り", w, "layout", {ph:"3LDK"}, ch),
+      (()=>{ const f = fld("面積（㎡）", w, "area", {ph:"72", type:"text"}, ch); const i=f.querySelector("input"); i.inputMode="decimal"; f.append(el("div",{class:"hint"},"数字だけでOK。㎡は自動で付きます")); return f; })()),
+    fld("工期", w, "period", {ph:"約2か月"}, ch),
+    fld("説明文（空行で段落）", w, "body", {area:true,rows:7}, ch),
+    upl("カバー写真（一覧と詳細の一番上）", w, "coverId", ch, "横長 2400×1600px 程度"));
+  // gallery
+  w.images = w.images || [];
+  const gbox = el("div",{class:"f"}, el("span",{},`写真ギャラリー（${w.images.length}枚）`));
+  const gl = el("div",{class:"gl"});
+  w.images.forEach((g,i) => {
+    const hasB = (w.pairs||[]).some(x=>x.a===g && x.b);
+    const t = el("div",{class:"g"+(w.coverId===g?" cov":""),"data-i":i}); t.style.backgroundImage = `url("${blob(g)}")`;
+    if (hasB) t.append(el("span",{class:"bdg"},"施工前あり"));
+    else t.append(el("button",{type:"button",class:"pre",title:"この写真の施工前の写真を追加する",onclick:e=>{ e.preventDefault(); e.stopPropagation();
+      pickFile(async f => { const id = await upload(f); if (!id) return; w.pairs = w.pairs || []; w.pairs.push({a:g, b:id, c:"", t:{s:1,x:0,y:0,r:0}}); ch(); drawEd(); toast("施工前を追加しました。スライダーで見比べられます"); }); }},"＋施工前"));
+    t.append(el("div",{class:"ops"},
+      el("button",{type:"button",class:"star"+(w.coverId===g?" on":""),title:"メイン写真にする","aria-label":"メイン写真にする",onclick:e=>{ e.preventDefault(); e.stopPropagation(); w.coverId=g; ch(); drawEd(); toast("メイン写真にしました"); }},"★"),
+      el("button",{type:"button",title:"外す","aria-label":"外す",onclick:e=>{ e.preventDefault(); e.stopPropagation(); w.images.splice(i,1); if(w.coverId===g) w.coverId=w.images[0]||""; ch(); drawEd(); }},"×")));
+    // drag to reorder (mouse and touch)
+    t.addEventListener("pointerdown", ev => {
+      if (ev.target.closest("button")) return;
+      ev.preventDefault();
+      const tiles = [...gl.children]; let over = i, moved = false;
+      const sx = ev.clientX, sy = ev.clientY;
+      t.setPointerCapture(ev.pointerId);
+      const mv = e => {
+        const dx = e.clientX - sx, dy = e.clientY - sy;
+        if (!moved && Math.hypot(dx,dy) < 6) return;
+        moved = true; t.classList.add("drag"); t.style.transform = `translate(${dx}px,${dy}px)`;
+        const hit = tiles.find(x => { if (x===t) return false; const r=x.getBoundingClientRect(); return e.clientX>=r.left && e.clientX<=r.right && e.clientY>=r.top && e.clientY<=r.bottom; });
+        tiles.forEach(x=>x.classList.remove("over")); over = hit ? +hit.dataset.i : i; if (hit) hit.classList.add("over");
+      };
+      const up = () => {
+        t.removeEventListener("pointermove", mv); t.removeEventListener("pointerup", up); t.removeEventListener("pointercancel", up);
+        t.classList.remove("drag"); t.style.transform = ""; tiles.forEach(x=>x.classList.remove("over"));
+        if (moved && over !== i){ const [m] = w.images.splice(i,1); w.images.splice(over,0,m); ch(); drawEd(); }
+
+      };
+      t.addEventListener("pointermove", mv); t.addEventListener("pointerup", up); t.addEventListener("pointercancel", up);
+    });
+    gl.append(t);
+  });
+  const add = el("div",{class:"up"}, el("div",{class:"tx"}, el("b",{},"写真を追加（複数まとめて選べます）"), "1枚20MBまで"));
+  const inp = el("input",{type:"file",accept:"image/*",multiple:true,"aria-label":"写真を追加"});
+  inp.onchange = async () => { for (const f of inp.files){ const id = await upload(f); if (id){ w.images.push(id); if (!w.coverId) w.coverId = id; ch(); } } drawEd(); };
+  add.append(inp);
+  gbox.append(el("div",{class:"hint"},"写真をドラッグして並べ替えできます。★を押した写真がメイン写真（一覧とページ上部）になります。写真の右上の「＋施工前」から施工前の写真を足すと、その写真はサイトで見比べられるスライダーになります。"));
+  gbox.append(gl, add);
+  // photos that have a before photo
+  w.pairs = (w.pairs || []).filter(x => x.a && w.images.includes(x.a));
+  if (w.pairs.length){
+    gbox.append(el("span",{style:"margin-top:14px"},`施工前つきの写真（${w.pairs.length}枚）`));
+    w.pairs.forEach((pr,i) => {
+      const th = (id,l) => { const d=el("div",{class:"pth"}); if(id) d.style.backgroundImage=`url("${blob(id)}")`; d.append(el("span",{},l)); return d; };
+      gbox.append(el("div",{class:"pcard"},
+        el("div",{style:"display:grid;grid-template-columns:1fr 1fr;gap:6px"}, th(pr.b,"施工前"), th(pr.a,"施工後")),
+        fld("ひとこと（任意）", pr, "c", {ph:"例：和室を洋室に"}, ch),
+        el("div",{style:"display:flex;gap:6px;flex-wrap:wrap"},
+          el("button",{type:"button",class:"b pr",onclick:()=>openCrop(w,pr)},"範囲を調整（クロップ）"),
+          el("button",{type:"button",class:"b",onclick:()=>openAlign(w,pr)},"位置・角度を微調整"),
+          el("button",{type:"button",class:"b",onclick:()=>pickFile(async f=>{ const id=await upload(f); if(!id) return; pr.b=id; pr.cb=null; pr.bd=null; pr.t={s:1,x:0,y:0,r:0}; ch(); drawEd(); })},"施工前を差し替え"),
+          el("button",{type:"button",class:"b",onclick:()=>pickFile(async f=>{ const id=await upload(f); if(!id) return; const k=w.images.indexOf(pr.a); if(k>=0) w.images[k]=id; if(w.coverId===pr.a) w.coverId=id; pr.a=id; pr.ca=null; pr.ad=null; pr.cb=null; pr.t={s:1,x:0,y:0,r:0}; ch(); drawEd(); toast("施工後を差し替えました"); })},"施工後を差し替え"),
+          el("button",{type:"button",class:"b dg",onclick:()=>{ w.pairs.splice(i,1); ch(); drawEd(); }},"施工前を外す"))));
+    });
+  }
+  B.append(gbox);
+  const del = el("button",{class:"b dg",onclick:async()=>{
+    if (!del.classList.contains("armed")){ del.classList.add("armed"); del.textContent="もう一度押すと削除します"; setTimeout(()=>{ del.classList.remove("armed"); del.textContent="この施工事例を削除"; },4000); return; }
+    try { clearTimeout(timers["works/"+w.id]); delete timers["works/"+w.id]; await db.doc("works/"+w.id).delete(); touched.delete("works/"+w.id); delete W[w.id]; selW=null; drawEd(); go("works"); toast("削除しました"); }
+    catch(e){ toast("削除できませんでした"); }
+  }},"この施工事例を削除");
+  B.append(del);
+}
+
+const PASS_SHA = "c28d4c3b6c9424edeca3bf72ea99c63e80a647bbe34d52614384a26844808be8";
+async function sha(t){ const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join(""); }
+function unlock(){ document.getElementById("gate").remove(); document.body.classList.remove("locked"); loaded = true; route = parse(location.hash); render(); }
+let ok = false; try { ok = sessionStorage.getItem("iroha-ok") === "1"; } catch(e){}
+if (ok) unlock();
+else {
+  const f = document.getElementById("gf"), i = document.getElementById("gp"), m = document.getElementById("gm");
+  f.addEventListener("submit", async e => { e.preventDefault();
+    if ((await sha(i.value.trim())) === PASS_SHA){ try { sessionStorage.setItem("iroha-ok","1"); } catch(err){} unlock(); }
+    else { m.textContent = "パスワードが違います"; i.select(); } });
+  setTimeout(()=>i.focus(), 50);
+}
+})();
+</script>
+</body>
+</html>
