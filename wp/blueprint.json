@@ -1,0 +1,88 @@
+{
+ "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+ "landingPage": "/",
+ "preferredVersions": {
+  "php": "8.3",
+  "wp": "latest"
+ },
+ "features": {
+  "networking": true
+ },
+ "login": true,
+ "steps": [
+  {
+   "step": "setSiteLanguage",
+   "language": "ja"
+  },
+  {
+   "step": "installTheme",
+   "themeData": {
+    "resource": "url",
+    "url": "https://marlab-mabe.github.io/irohahome-draft/wp/irohahome.zip"
+   },
+   "options": {
+    "activate": true
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/tmp/iroha/w1.jpg",
+   "data": {
+    "resource": "url",
+    "url": "https://marlab-mabe.github.io/irohahome-draft/wp/img/w1.jpg"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/tmp/iroha/w2.jpg",
+   "data": {
+    "resource": "url",
+    "url": "https://marlab-mabe.github.io/irohahome-draft/wp/img/w2.jpg"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/tmp/iroha/w3.jpg",
+   "data": {
+    "resource": "url",
+    "url": "https://marlab-mabe.github.io/irohahome-draft/wp/img/w3.jpg"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/tmp/iroha/w4.jpg",
+   "data": {
+    "resource": "url",
+    "url": "https://marlab-mabe.github.io/irohahome-draft/wp/img/w4.jpg"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/tmp/iroha/w5.jpg",
+   "data": {
+    "resource": "url",
+    "url": "https://marlab-mabe.github.io/irohahome-draft/wp/img/w5.jpg"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/tmp/iroha/w6.jpg",
+   "data": {
+    "resource": "url",
+    "url": "https://marlab-mabe.github.io/irohahome-draft/wp/img/w6.jpg"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/tmp/iroha/w7.jpg",
+   "data": {
+    "resource": "url",
+    "url": "https://marlab-mabe.github.io/irohahome-draft/wp/img/w7.jpg"
+   }
+  },
+  {
+   "step": "runPHP",
+   "code": "<?php\nrequire '/wordpress/wp-load.php';\nrequire_once ABSPATH . 'wp-admin/includes/image.php';\n$ids = array();\nfor ( $i = 1; $i <= 7; $i++ ) {\n\t$up = wp_upload_dir();\n\t$dest = $up['path'] . \"/iroha-w$i.jpg\";\n\tcopy( \"/tmp/iroha/w$i.jpg\", $dest );\n\t$aid = wp_insert_attachment( array( 'post_mime_type' => 'image/jpeg', 'post_title' => \"施工事例 写真$i\", 'post_status' => 'inherit' ), $dest );\n\twp_update_attachment_metadata( $aid, wp_generate_attachment_metadata( $aid, $dest ) );\n\t$ids[] = $aid;\n}\n$p = wp_insert_post( array( 'post_type' => 'iroha_work', 'post_status' => 'publish', 'post_title' => '団地のフルリノベーション' ) );\nupdate_post_meta( $p, '_iroha', array( 'cat' => 'apartment', 'location' => '横浜市', 'scope' => 'フルリノベーション', 'building' => '団地', 'layout' => '1LDK', 'area' => '66', 'period' => '', 'year' => '2021', 'month' => '3', 'body' => '', 'images' => array_slice( $ids, 0, 6 ), 'cover' => $ids[0], 'pairs' => array( array( 'a' => $ids[3], 'b' => $ids[6] ) ) ) );\nset_post_thumbnail( $p, $ids[0] );\nupdate_option( 'blogname', 'いろはホーム（確認用）' );\n"
+  }
+ ]
+}
