@@ -372,6 +372,50 @@ body.ed-open .ed{transform:none}
 .tag{font-size:10.5px;border:1px solid #D3D9E0;border-radius:10px;padding:0 7px;color:#5B646E}
 .chk{display:flex;gap:8px;align-items:center;font-size:13px}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#15181C;color:#fff;padding:9px 16px;border-radius:5px;font-family:var(--ui);font-size:13px;letter-spacing:0;z-index:60}
+
+/* works detail: info left, photos right */
+.dhero .zm{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.dhero .im,.dhero .ph{height:min(64vh,680px)!important;min-height:340px!important;max-height:none!important}
+.dhero::after{background:linear-gradient(to bottom,rgba(0,0,0,.3),transparent 26%)!important}
+.wd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(48px,7vw,120px);padding-top:104px;align-items:start}
+.wd-i{position:sticky;top:104px}
+.wt{margin:0;font-weight:500;font-size:clamp(20px,1.9vw,26px);letter-spacing:.1em;line-height:1.55}
+.wy{font-family:var(--en);font-size:13px;letter-spacing:.06em;margin-top:10px;color:var(--m)}
+.wtag{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.wtag span{border:1px solid var(--k);border-radius:999px;padding:5px 13px 4px;font-size:11px;letter-spacing:.08em;line-height:1.3}
+.wdl{margin:44px 0 0;font-size:13px}
+.wdl div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:7px 0}
+.wdl dt{color:var(--m)}
+.wdl dd{margin:0}
+.wtx{margin-top:44px}
+.wd-p{display:flex;flex-direction:column;gap:clamp(40px,5vw,72px)}
+.wf{margin:0}
+.wf .zm{display:block;padding:0;border:0;background:none;cursor:zoom-in;width:100%}
+.wf .zm img{display:block;width:auto;max-width:100%;height:auto;max-height:78vh;margin:0}
+.wf .cmp{max-width:100%}
+@media (max-width:900px){
+  .dhero .im,.dhero .ph{height:56vh!important}
+  .wd{grid-template-columns:1fr;gap:56px;padding-top:56px}
+  .wd-i{position:static}
+  .wdl{margin-top:32px}.wtx{margin-top:32px}
+  .wf .zm img{max-height:none;width:100%}
+}
+/* lightbox: swipe or arrows to slide */
+.lbx{position:fixed;inset:0;z-index:200;background:#0A0A0A;display:flex;align-items:center}
+.lbx[hidden]{display:none}
+.lbx-t{display:flex;width:100%;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.lbx-t::-webkit-scrollbar{display:none}
+.lbx-s{flex:0 0 100%;height:100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:64px clamp(16px,6vw,96px)}
+.lbx-s img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.lbx button{position:absolute;border:0;background:none;color:#fff;cursor:pointer;font-family:var(--en);padding:0}
+.lbx-x{top:16px;right:20px;width:44px;height:44px;font-size:30px;font-weight:300;line-height:44px}
+.lbx-p,.lbx-n{top:50%;width:56px;height:88px;transform:translateY(-50%);font-size:34px;font-weight:200;opacity:.75}
+.lbx-p:hover,.lbx-n:hover,.lbx-x:hover{opacity:1}
+.lbx-p{left:8px}.lbx-n{right:8px}
+.lbx-p[disabled],.lbx-n[disabled]{opacity:.15;cursor:default}
+.lbx-c{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#fff;font-family:var(--en);font-size:12px;letter-spacing:.14em;opacity:.8}
+@media (max-width:700px){.lbx-p,.lbx-n{display:none}.lbx-s{padding:56px 0}}
+body.lbx-open{overflow:hidden}
 </style>
 </head>
 <body class="locked">
@@ -436,6 +480,35 @@ const img = (id, label, cls="im") => id ? `<img class="${cls}" src="${blob(id)}"
 const lk = (to, inner, cls="") => `<a class="${cls}" href="#${to}" data-go="${to}">${inner}</a>`;
 const telHref = t => "tel:" + String(t||"").replace(/[^\d+]/g,"");
 function toast(m){ const t=$("#toast"); t.textContent=m; t.hidden=false; clearTimeout(toast.t); toast.t=setTimeout(()=>t.hidden=true,2400); }
+
+// ---------- lightbox ----------
+let ZS = [];
+const LB = (() => {
+  const el = document.createElement("div");
+  el.className = "lbx"; el.hidden = true; el.setAttribute("role","dialog"); el.setAttribute("aria-label","写真");
+  el.innerHTML = `<div class="lbx-t"></div><button type="button" class="lbx-p" aria-label="前の写真">‹</button><button type="button" class="lbx-n" aria-label="次の写真">›</button><button type="button" class="lbx-x" aria-label="閉じる">×</button><div class="lbx-c"></div>`;
+  document.body.appendChild(el);
+  const t = el.querySelector(".lbx-t"), c = el.querySelector(".lbx-c"), p = el.querySelector(".lbx-p"), n = el.querySelector(".lbx-n");
+  const cur = () => Math.round(t.scrollLeft / Math.max(1, t.clientWidth));
+  const upd = () => { const i = cur(), N = t.children.length; c.textContent = (i+1) + " / " + N; p.disabled = i<=0; n.disabled = i>=N-1; };
+  const to = (i, smooth) => { t.scrollTo({left: i * t.clientWidth, behavior: smooth ? "smooth" : "auto"}); };
+  const close = () => { el.hidden = true; document.body.classList.remove("lbx-open"); t.innerHTML = ""; };
+  t.addEventListener("scroll", () => requestAnimationFrame(upd), {passive:true});
+  p.onclick = () => to(cur()-1, true); n.onclick = () => to(cur()+1, true);
+  el.querySelector(".lbx-x").onclick = close;
+  el.addEventListener("click", e => { if (e.target.classList.contains("lbx-s")) close(); });
+  document.addEventListener("keydown", e => { if (el.hidden) return;
+    if (e.key==="Escape") close(); else if (e.key==="ArrowRight") to(cur()+1, true); else if (e.key==="ArrowLeft") to(cur()-1, true); });
+  window.addEventListener("resize", () => { if (!el.hidden) to(cur(), false); });
+  return { open(list, i){
+    if (!list.length) return;
+    t.innerHTML = list.map(id => `<div class="lbx-s"><img src="${blob(id)}" alt="" draggable="false"></div>`).join("");
+    el.hidden = false; document.body.classList.add("lbx-open");
+    requestAnimationFrame(() => { to(Math.max(0, Math.min(i, list.length-1)), false); upd(); });
+  }, close };
+})();
+document.addEventListener("click", e => { const z = e.target.closest("[data-zoom]"); if (!z) return; e.preventDefault(); LB.open(ZS, +z.dataset.zoom || 0); });
+window.addEventListener("hashchange", () => LB.close());
 
 function parse(h){
   const p = String(h||"").replace(/^#\/?/,"");
@@ -525,9 +598,21 @@ function render(){
       const gal = (w.images||[]).filter(g=>g && !befores.has(g) && (g!==w.coverId || pairOf(g)));
       const cmp = x => { const ar = frameAR(x); const bc = okC(x.cb);
         return `<div class="cmp" style="--p:50%"><div class="st${ar?" crp":""}"${ar?` style="aspect-ratio:${ar.toFixed(5)}"`:""}><img class="after" src="${blob(x.a)}" alt="施工後" loading="lazy"${ar?` style="${cropCss(x.ca)}"`:""}><div class="bw"><div class="bt" style="transform:${tfOf(x.t)}"><img class="before${bc?" crp":""}" src="${blob(x.b)}" alt="施工前" loading="lazy"${bc?` style="${cropCss(x.cb)}"`:""}></div></div><span class="lb l">Before</span><span class="lb r">After</span><span class="knob"></span><input type="range" min="0" max="100" value="50" aria-label="施工前と施工後を見比べる"></div>${x.c?`<figcaption>${esc(x.c)}</figcaption>`:""}</div>`; };
-      body = `<section class="dhero">${img(w.coverId,"COVER  2400 × 1600")}<div class="hcap"><div class="sm">${esc(c[2])}${w.location?"　⊙ "+esc(w.location):""}</div><h1>${esc(w.title||"（無題）")}</h1></div></section>
-        <div class="wrap"><section class="two"><dl class="dl">${rows.map(x=>`<div><dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join("")}</dl><div class="txt">${paras(w.body)}</div></section>
-        ${gal.length?`<div class="gal">${gal.map((g,k)=>{ const pr=pairOf(g); return pr ? `<figure class="g${k%4} wide">${cmp(pr)}</figure>` : `<figure class="g${k%4}">${img(g,"")}</figure>`; }).join("")}</div>`:""}
+      const shots = [w.coverId, ...gal.map(g => g)].filter(Boolean);
+      ZS = shots;
+      const zi = g => shots.indexOf(g);
+      const rowsD = rows.filter(x => x[0] !== "区分" && x[0] !== "所在地" && x[0] !== "竣工");
+      body = `<section class="dhero"><button type="button" class="zm" data-zoom="0" aria-label="写真を拡大">${img(w.coverId,"COVER  2400 × 1600")}</button></section>
+        <div class="wrap"><div class="wd">
+          <aside class="wd-i">
+            <h1 class="wt">${esc(w.title||"（無題）")}</h1>
+            ${ymOf(w)?`<div class="wy">${esc(ymOf(w))}</div>`:""}
+            <div class="wtag"><span>${esc(c[1])}</span>${w.location?`<span>${esc(w.location)}</span>`:""}</div>
+            ${rowsD.length?`<dl class="wdl">${rowsD.map(x=>`<div><dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join("")}</dl>`:""}
+            ${w.body?`<div class="txt wtx">${paras(w.body)}</div>`:""}
+          </aside>
+          <div class="wd-p">${gal.map(g=>{ const pr=pairOf(g); return pr ? `<figure class="wf">${cmp(pr)}</figure>` : `<figure class="wf"><button type="button" class="zm" data-zoom="${zi(g)}" aria-label="写真を拡大">${img(g,"")}</button></figure>`; }).join("")}</div>
+        </div>
         <nav class="pn"><span>${prev?lk("w-"+prev.id,"← "+esc(prev.title||"前へ")):""}</span>${lk("works","一覧へ")}<span>${next?lk("w-"+next.id,esc(next.title||"次へ")+" →"):""}</span></nav></div>`;
     }
   }
